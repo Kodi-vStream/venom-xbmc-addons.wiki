@@ -1,5 +1,3 @@
-#Créer une source#
-
 ###Logiciel Utile###
 Editeur Python: 
 [Sublime Text](http://www.sublimetext.com/)
