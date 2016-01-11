@@ -1,4 +1,4 @@
-Dossier addon de Kodi
+### Dossier addon de Kodi
 
 - Android : **Android/data/org.xbmc.kodi/files/.kodi/addon/**
 - iOS : **/private/var/mobile/Library/Preferences/Kodi/addon/**
@@ -7,6 +7,16 @@ Dossier addon de Kodi
 - OpenELEC : **/storage/.kodi/addon/**
 - Windows : **%APPDATA%\roaming\kodi\addon\**
 
-2) Remplacer **kodi** par **xbmc** suivant la version installer.
+1) Remplacer **kodi** par **xbmc** suivant la version installer.
 
-3) Appdatta et .kodi sont des fichiers cacher.
+2) Appdatta et .kodi sont des fichiers cacher.
+
+
+
+###Dossier vStream:
+
+- **plugin.video.vstream**
+
+1) Ajouter un site \resources\sites\votre site.py
+
+2) Ajouter un host \resources\hosters\votre host.py
