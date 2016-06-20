@@ -1,6 +1,7 @@
 Android:
 <data/sdcard/Android>/data/org.xbmc.kodi/cache/temp/kodi.log
-or /sdcard/Android/data/org.xbmc.kodi/files/.kodi/temp/kodi.log
+ou
+/sdcard/Android/data/org.xbmc.kodi/files/.kodi/temp/kodi.log
 
 iOS/ATV2	:
 private/var/mobile/Library/Preferences/kodi.log
