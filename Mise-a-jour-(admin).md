@@ -29,6 +29,9 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/contents/plugin.vide
 - Merge le pull request
 
 
+Note a priori Github veut qu'on merge aussi beta des Pull Request fait sur Master même si y a pas de modification de fichier, c'est pas terrible mais bon pour le moment pas la peine.
+
+
 
 
 
