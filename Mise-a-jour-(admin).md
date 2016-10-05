@@ -1,8 +1,12 @@
+1) Toujours modifier les sites et les hosts sur la branche Beta.
+
+2) Mettre a jour les fichiers .json
+
 #Sites : 
 
 Editer 
 
-https://github.com/Kodi-vStream/venom-xbmc-addons/blob/master/sites.json
+https://github.com/Kodi-vStream/venom-xbmc-addons/blob/Beta/sites.json
  
 Coller
  
@@ -12,11 +16,20 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/contents/plugin.vide
 
 Editer
 
-https://github.com/Kodi-vStream/venom-xbmc-addons/blob/master/hosts.json
+https://github.com/Kodi-vStream/venom-xbmc-addons/blob/Beta/hosts.json
 
 Coller
 
 https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/contents/plugin.video.vstream/resources/hosters?ref=master
+
+3) Créer un Pull Requests
+
+- Comparing Master à Beta
+- creer le Pull request
+- Merge le pull request
+
+
+
 
 
 
