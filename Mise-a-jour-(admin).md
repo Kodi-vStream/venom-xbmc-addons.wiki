@@ -1,6 +1,6 @@
 1) Toujours modifier les sites et les hosts sur la branche Beta.
 
-2) Mettre a jour les fichiers .json
+2) Mettre a jour les fichiers .json sur la branche Beta
 
 #Sites : 
 
