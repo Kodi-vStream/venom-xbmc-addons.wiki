@@ -8,7 +8,8 @@
 3) Mettre a jour les fichiers .json sur la branche Beta
 
 4) Mettre a jour Master avec les nouveaux fichier .json
--Même metode que n°2
+
+- Même metode que n°2
 
 #Sites : 
 
