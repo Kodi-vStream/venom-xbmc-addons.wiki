@@ -1,10 +1,14 @@
 1) Toujours modifier les sites et les hosts sur la branche Beta.
 
 2) Mettre a jour les fichiers .py site/ et host/ sur Master par un pull request
+- Pull Request / New Pull Request
+- Compare Master ... Beta / Create Pull Request
+- Merge Pull Request / confirm Merge.
 
 3) Mettre a jour les fichiers .json sur la branche Beta
 
 4) Mettre a jour Master avec les nouveaux fichier .json
+-Même metode que n°2
 
 #Sites : 
 
