@@ -1,0 +1,12 @@
+Tout d'abord verifiez que le site n'existe pas deja (meme sous un autre nom) et que quelqu'un n'est pas deja sur le coup. Il y a egalement un repertoire de sources commencees mais jamais finie.
+
+Pour vous aider, vous pouvez partir du fichier squelette https://github.com/Kodi-vStream/venom-xbmc-addons/blob/Beta/ajouter_une_source.py (et c'est meme conseille de partir de ce fichier, plutot que d'une source existante.
+
+Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'afficher dans "toutes les sources".
+
+Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) GMIS.
+
+En cas de blocage total, mettez votre fichier sur un site comme pastebin, et demandez un coup de main sur le Github en passant le lien.
+
+Merci de faire un effort pour au moins commencer le fichier avant de demander de l'aide.
+
