@@ -10,6 +10,8 @@ En cas de blocage total, mettez votre fichier sur un site comme pastebin, et dem
 
 Merci de faire un effort pour au moins commencer le fichier avant de demander de l'aide.
 
+Une fois finis, vous pouvez aussi le proposer en version officielle, sans votre feu vert, votre fichier ne sera pas reutilise.
+
 ###Logiciel Utile###
 Editeur Python: 
 [Sublime Text](http://www.sublimetext.com/)
