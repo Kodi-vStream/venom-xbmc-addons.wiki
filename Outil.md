@@ -6,7 +6,7 @@ vStream propose plusieurs outils pour vous aidez.
 
 2) **Upload Kodi log** : Upload automatiquement votre log sur Slexy vous pouvez par la suite simplement nous transmettre l'ID vous étant donner en popup. Votre log http://slexy.org/view/+vodeID
 
-3) **Clear cache addon** : Supprimer le cache de vStream toutes les donners utilisateur seront supprimés marque page et base de donner de lecture.
+3) **Clear cache addon** : Supprimer le cache de vStream toutes les données utilisateur seront supprimés marque page et base de données de lecture.
 
 4) **Clear cache Xbmc** : Supprime les fichiers temporaires de (Xbmc|kodi) 
 
