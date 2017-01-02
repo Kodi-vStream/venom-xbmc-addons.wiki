@@ -2,7 +2,7 @@ Tout d'abord verifiez que le site n'existe pas deja (meme sous un autre nom) et 
 
 Pour vous aider, vous pouvez partir du fichier squelette https://github.com/Kodi-vStream/venom-xbmc-addons/blob/Beta/ajouter_une_source.py (et c'est meme conseille de partir de ce fichier, plutot que d'une source existante.
 
-Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'afficher dans "toutes les sources".
+Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'afficher dans "toutes les sources". Si ce n'est pas le cas vous avez surement une erreur de syntaxe ou de mise en page.
 
 Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) GMIS.
 
