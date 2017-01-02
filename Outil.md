@@ -8,10 +8,10 @@ vStream propose plusieurs outils pour vous aidez.
 
 3) **Clear cache addon** : Supprimer le cache de vStream toutes les donners utilisateur seront supprimés marque page et base de donner de lecture.
 
-4 **Clear cache Xbmc** : Supprime les fichiers temporaires de (Xbmc|kodi) 
+4) **Clear cache Xbmc** : Supprime les fichiers temporaires de (Xbmc|kodi) 
 
-5 **Clear .fi files** : Supprime les fichiers temporaires .fi (fichier de navigation)
+5) **Clear .fi files** : Supprime les fichiers temporaires .fi (fichier de navigation)
 
-6 **Clear Thumbnails** : Supprime les images temporaires ainsi que leur lien dans la base de donnée Kodi.
+6) **Clear Thumbnails** : Supprime les images temporaires ainsi que leur lien dans la base de donnée Kodi.
 
-7 **Refresh skin** : Recharge le skin (utile si vous avez un problème d'affichage)
+7) **Refresh skin** : Recharge le skin (utile si vous avez un problème d'affichage)
