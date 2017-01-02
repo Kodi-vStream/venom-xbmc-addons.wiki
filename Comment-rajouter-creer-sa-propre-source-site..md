@@ -10,3 +10,12 @@ En cas de blocage total, mettez votre fichier sur un site comme pastebin, et dem
 
 Merci de faire un effort pour au moins commencer le fichier avant de demander de l'aide.
 
+###Logiciel Utile###
+Editeur Python: 
+[Sublime Text](http://www.sublimetext.com/)
+ou
+[Notepad++](http://notepad-plus-plus.org/fr/)
+
+Test ``sPatern``: 
+[Pythex](http://pythex.org/)
+
