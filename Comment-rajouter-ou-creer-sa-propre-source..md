@@ -2,7 +2,12 @@ Tout d'abord verifiez que le site n'existe pas deja (meme sous un autre nom) et 
 
 Pour vous aider, vous pouvez partir du fichier squelette https://github.com/Kodi-vStream/venom-xbmc-addons/blob/Beta/ajouter_une_source.py (et c'est meme conseille de partir de ce fichier, plutot que d'une source existante.
 
-Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'afficher dans "toutes les sources". Si ce n'est pas le cas vous avez surement une erreur de syntaxe ou de mise en page.
+Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'afficher dans "toutes les sources". Si ce n'est pas le cas vous avez surement une erreur de syntaxe ou de mise en page. Malheureusement pour vous, a cette etape Vstream "cache" toute les erreurs dans les logs (pour eviter de tout planter), donc si vous lisez
+
+`01:16:19 T:6276 NOTICE: [PLUGIN] Vstream: Load Plugin masource_org`   
+`01:16:19 T:6276 NOTICE: [PLUGIN] Vstream: Cant import plugin masource_org`
+
+C'est effectivement un probleme dans le code. Si vous etes vraiment perdu, le site http://infoheap.com/python-lint-online/ peut vous aider a trouver la ligne en defaut.
 
 Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) GMIS.
 
