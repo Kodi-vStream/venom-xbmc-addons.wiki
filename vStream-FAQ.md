@@ -6,7 +6,7 @@ Kodi, anciennement XBMC, est un lecteur multimédia libre, il permet de lire un 
 
 https://kodi.tv/
 
-#### Pourquoi la recherche visuelle affiche-t-elle des films sans lien?
+#### Pourquoi la recherche visuelle affiche-t-elle des films sans liens?
 
 Les informations sont tirées de TMDB (The Movie Database) ces informations ne sont pas modifiables, nous prenons les informations du film puis la recherche globale de vStream recherche une correspondance sur les sites.
 
