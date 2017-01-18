@@ -1,0 +1,17 @@
+## foire aux Questions!
+
+#### C'est Quoi KODI!
+
+Kodi, anciennement XBMC, est un lecteur multimédia libre, il permet de lire un très grand nombre de formats, mais également de regarder des streamings grâce au addons. 
+
+https://kodi.tv/
+
+#### Pourquoi la recherche visuelle affiche-t-elle des films sans lien?
+
+Les informations sont tirées de TMDB (The Movie Database) ces informations ne sont pas modifiables, nous prenons les informations du film puis la recherche globale de vStream recherche une correspondance sur les sites.
+
+
+
+
+
+
