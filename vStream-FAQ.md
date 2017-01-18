@@ -1,4 +1,4 @@
-## foire aux Questions!
+## Foire aux Questions!
 
 #### C'est Quoi KODI!
 
