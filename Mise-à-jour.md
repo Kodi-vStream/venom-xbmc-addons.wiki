@@ -22,6 +22,7 @@ Les dossiers de vStream sont des fichiers cachés.
 
 - https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Dossier-vStream
 
-ATTENTION ne pas copier des fichiers du core de vStream (en fait les seuls interessants pour vous sont dans le repertoire "sites" et "hosters".
+####ATTENTION
+Ne pas copier des fichiers du core de vStream (en fait les seuls interessants pour vous sont dans le repertoire "sites" et "hosters".
 
-ATTENTION la mise a jour auto et semi-auto modifiera ces fichiers.
+La mise a jour auto et semi-auto modifiera ces fichiers.
