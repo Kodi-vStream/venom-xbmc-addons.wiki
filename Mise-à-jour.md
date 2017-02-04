@@ -9,6 +9,7 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/releases/tag/Repository
 Tous les trois jours vStream vérifie les mises à jour des Sites et des Hosts (et lors de la PREMIERE install.
 - Si il y a aucune mise a jour l'addon ne fait rien.
 - Sinon un menu vert dans l'accueil vous indiquera "Mise a jour disponible", il suffit de cliquer pour lancer la mise a jour.
+- Sur certain systeme, kodi met en cache la page d’accueil et du coup les MAJ peuvent etre différées de plusieurs jours, dans l'onglet "outils" des parametres de Vstream vous trouverez la date de la derniere MAJ, si celle si date de plus de 4 jours, il vous suffit de vider le cache de Kodi (toujours dispo dans l'onglet "outils")
 
 ####Mise à jour Manuelle
 
