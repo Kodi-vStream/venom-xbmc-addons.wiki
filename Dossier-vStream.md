@@ -3,9 +3,10 @@
 - Android : **Android/data/org.xbmc.kodi/files/.kodi/addon/**
 - iOS : **/private/var/mobile/Library/Preferences/Kodi/addon/**
 - Linux : **~/.kodi/addon/**
-- Mac : **/Users//Library/Application Support/Kodi/addon/**
+- Mac : **/Users/xxx/Library/Application Support/Kodi/addon/**
 - OpenELEC : **/storage/.kodi/addon/**
 - Windows : **%APPDATA%\roaming\kodi\addon\**
+- Windows 10 (Store) : **\Users\xxx\AppData\Local\Packages\XBMCFoundation.Kodi_xxx\LocalCache\Roaming\Kodi\addons\**
 
 1) Remplacer **kodi** par **xbmc** suivant la version installer.
 
