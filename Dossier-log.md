@@ -17,3 +17,6 @@ $HOME/.kodi/temp/kodi.log
 ####Windows
 %APPDATA%\Kodi\kodi.log
 C:\Users\%USER%\AppData\Roaming\Kodi
+
+####Windows 10 (Store)
+C:\Users\%USER%\AppData\Local\Packages\XBMCFoundation.Kodi_xxx\LocalCache\Roaming\Kodi
