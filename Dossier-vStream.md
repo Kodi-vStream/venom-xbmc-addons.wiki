@@ -8,9 +8,9 @@
 - Windows : **%APPDATA%\roaming\kodi\addon\**
 - Windows 10 (Store) : **\Users\%USER%\AppData\Local\Packages\XBMCFoundation.Kodi_xxx\LocalCache\Roaming\Kodi\addons\**
 
-1) Remplacer **kodi** par **xbmc** suivant la version installer.
+1) Remplacer **kodi** par **xbmc** suivant la version installée.
 
-2) Appdatta et .kodi sont des fichiers cacher.
+2) Appdatta et .kodi sont des fichiers caches.
 
 
 
