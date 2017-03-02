@@ -1,10 +1,10 @@
-####Mise à jour automatique (Par repository)
+####Mise à jour automatique de Vstrem (le coeur)
 
-Installer notre repository pour avoir la dernière version installer automatiquement
+Installer notre repository pour avoir la dernière version installée automatiquement
 
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/tag/Repository
 
-####Mise à jour semi-automatique (Dans le menu d’accueil de vStream)
+####Mise à jour semi-automatique des fichiers "sites" et "hosts"(Dans le menu d’accueil de vStream)
 
 Tous les trois jours vStream vérifie les mises à jour des Sites et des Hosts (et lors de la PREMIERE install.
 - Si il y a aucune mise a jour l'addon ne fait rien.
