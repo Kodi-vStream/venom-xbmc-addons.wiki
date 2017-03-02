@@ -1,6 +1,6 @@
 ####Mise à jour automatique de Vstream (l'addon complet)
 
-Installer notre repository pour avoir la dernière version installée automatiquement
+Installer notre repository pour avoir la dernière version installée automatiquement, mais certains fichiers ne seront pas a jours (cf plus bas)
 
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/tag/Repository
 
