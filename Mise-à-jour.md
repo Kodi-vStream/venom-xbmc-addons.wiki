@@ -1,4 +1,4 @@
-####Mise à jour automatique de Vstrem (le coeur)
+####Mise à jour automatique de Vstream (l'addon complet)
 
 Installer notre repository pour avoir la dernière version installée automatiquement
 
