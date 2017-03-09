@@ -9,11 +9,12 @@ Placez ce fichier dans le repertoire "site" de Vstream et vous le verrez s'affic
 
 C'est effectivement un probleme dans le code. Si vous etes vraiment perdu, le site http://infoheap.com/python-lint-online/ peut vous aider a trouver la ligne en defaut.
 
-Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) GMIS.
+Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) "GMIS".
 
-**La methode sous firefox.**
 
+**La methode sous firefox.**   
 Selectionnez la partie de la page qui vous interesse, (quelques titres/images/liens), clic droit "code source de la selection", copier/coller le code obtenu sur le site regex101 (ou celui que vous preferez), et il ne vous reste plus qu'a tester vos regex.
+
 
 En cas de blocage total, mettez votre fichier sur un site comme pastebin, et demandez un coup de main sur le Github en passant le lien.
 
