@@ -11,25 +11,38 @@ C'est effectivement un probleme dans le code. Si vous etes vraiment perdu, le si
 
 Le debut est facile, mais vous allez surement ralentir en arrivant aux regex. Pour vous aider, le site https://regex101.com/ sera votre meilleur ami, pensez a mettre en option (le petit drapeau a droite) "GMIS".
 
-
-**La methode sous firefox.**   
-Selectionnez la partie de la page qui vous interesse, (quelques titres/images/liens), clic droit "code source de la selection", copier/coller le code obtenu sur le site regex101 (ou celui que vous preferez), et il ne vous reste plus qu'a tester vos regex.
-
-Pour avoir un explication sur les regex, le plus simple etant de chercher "tutorial expression reguliere" sur google. Les plus utilisées sur Vstream sont:
-
-
 En cas de blocage total, mettez votre fichier sur un site comme pastebin, et demandez un coup de main sur le Github en passant le lien.
 
 Merci de faire un effort pour au moins commencer le fichier avant de demander de l'aide.
 
 Une fois finis, vous pouvez aussi le proposer en version officielle, sans votre feu vert, votre fichier ne sera pas reutilise.
 
+
+###Exemple de methode sous firefox pour trouver les regex.   
+Selectionnez la partie de la page qui vous interesse, (quelques titres/images/liens), clic droit "code source de la selection", copier/coller le code obtenu sur le site regex101 (ou celui que vous preferez), et il ne vous reste plus qu'a tester vos regex.
+
+Pour avoir un explication sur les regex, le plus simple etant de chercher "tutorial expression reguliere" sur google (trop de chose a expliquer ici).    
+Les plus utilisées sur Vstream sont par exemple:   
+
+- code html   
+`<code html><balise1>titre du film<balise2></balise3><code a n'en plus finir et qui peut changer><img="url du poster"><balise7><a ref="lien"><\a><balise9>`   
+- Regex   
+`<balise1>(.+?)<balise2>.+?<img="([^"]+)"><balise7><a ref="(.+?)">`   
+
+(.+?) : n'importe quel caractere, une fois ou plus, en prennant la chaine la plus courte possible, et on capture.   
+.+? : n'importe quel caractere, une fois ou plus, en prennant la chaine la plus courte possible, mais on s'en fiche.   
+([^"]+) : Tout les caracteres sauf le ", une fois ou plus et on la capture.   
+
+Dans l'exemple precedent on se retrouve avec:   
+aEntry[0] : titre du film   
+aEntry[1] : url du poster   
+aEntry[2] : lien   
+
 ###Logiciel Utile###
 Editeur Python: 
 [Sublime Text](http://www.sublimetext.com/)
 ou
-[Notepad++](http://notepad-plus-plus.org/fr/)
-
-Test ``sPatern``: 
+[Notepad++](http://notepad-plus-plus.org/fr/)   
+Test ``sPattern``: 
 [Pythex](http://pythex.org/)
 
