@@ -5,7 +5,7 @@
 
 [Issues Github](https://github.com/LordVenom/venom-xbmc-addons/issues)
 
-####créer un nouvelle source utiliser le fichier avec commentaire pour vous aider.
+####créer une nouvelle source et utiliser le fichier avec commentaire pour vous aider.
 
 [Fichier avec commentaire](https://github.com/LordVenom/venom-xbmc-addons/blob/master/ajouter_une_source.py)
 
