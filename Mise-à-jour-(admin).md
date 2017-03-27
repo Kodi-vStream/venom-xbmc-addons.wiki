@@ -1,15 +1,15 @@
 1) Toujours modifier les sites et les hosts sur la branche Beta.
 
-2) Mettre a jour les fichiers .py site/ et host/ sur Master par un pull request
+2) Mettre à jour les fichiers .py site/ et host/ sur Master par un pull request
 - Pull Request / New Pull Request
 - Compare Master ... Beta / Create Pull Request
 - Merge Pull Request / confirm Merge.
 
-3) Mettre a jour les fichiers .json sur la branche Beta
+3) Mettre à jour les fichiers .json sur la branche Beta
 
-4) Mettre a jour Master avec les nouveaux fichier .json
+4) Mettre à jour Master avec les nouveaux fichier .json
 
-- Même metode que n°2
+- Même méthode que n°2
 
 #Sites : 
 
@@ -33,8 +33,8 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/contents/plugin.vide
 
 3) Créer un Pull Requests
 
-- Comparing Master à Beta
-- creer le Pull request
+- Comparer Master à Beta
+- créer le Pull request
 - Merge le pull request
 
 
