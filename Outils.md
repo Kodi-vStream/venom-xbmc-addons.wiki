@@ -1,4 +1,4 @@
-###Paramètres Outil###
+###Paramètres Outils###
 
 vStream propose plusieurs outils pour vous aider.
 
