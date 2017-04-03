@@ -18,7 +18,7 @@ Merci de faire un effort pour au moins commencer le fichier avant de demander de
 Une fois fini, vous pouvez aussi le proposer en version officielle, sans votre feu vert, votre fichier ne sera pas réutilisé.
 
 
-###Exemple de méthode sous Firefox pour trouver les regex.   
+## Exemple de méthode sous Firefox pour trouver les regex. ##  
 Sélectionnez la partie de la page qui vous intéresse, (quelques titres/images/liens), clic droit "code source de la sélection", copier/coller le code obtenu sur le site regex101 (ou celui que vous préférez), et il ne vous reste plus qu'à tester vos regex.
 
 Pour avoir un explication sur les regex, le plus simple étant de chercher "tutorial expression régulière" sur google (trop de choses à expliquer ici).  
@@ -39,7 +39,10 @@ aEntry[0] : titre du film
 aEntry[1] : url du poster   
 aEntry[2] : lien   
 
-###Logiciel Utile###
+## Image ##
+[![Demo](http://zupimages.net/up/17/14/145p.jpg)](http://zupimages.net/up/17/14/145p.jpg)
+
+## Logiciel Utile ##
 Editeur Python: 
 [Sublime Text](http://www.sublimetext.com/)
 ou
