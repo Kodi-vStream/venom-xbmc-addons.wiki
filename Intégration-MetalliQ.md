@@ -4,19 +4,19 @@ Tuto installer MetalliQ by @Arias800
 
 - [Télécharger le fichier json d'intégration](https://github.com/Arias800/zonal.vstream.o.metalliq.json/raw/master/zonal.vstream.o.metalliq.json)
 
-- Copier le fichier zonal.vstream.o.metalliq.json dans le dossier player :
+- Copier le fichier zonal.vstream.o.metalliq.json dans le dossier **player** :
 
-Android : /data/org.xbmc.kodi/files/.kodi/userdata/addon_data\plugin.video.metalliq\players
+**Android** : /data/org.xbmc.kodi/files/.kodi/userdata/addon_data\plugin.video.metalliq\players
 
-iOS : /private/var/mobile/Library/Preferences/Kodi/userdata/addon_data\plugin.video.metalliq\players
+**iOS** : /private/var/mobile/Library/Preferences/Kodi/userdata/addon_data\plugin.video.metalliq\players
 
-Linux : ~/.kodi/userdata/addon_data\plugin.video.metalliq\players
+**Linux** : ~/.kodi/userdata/addon_data\plugin.video.metalliq\players
 
-Mac : /Users/<your_user_name>/Library/Application/Support/Kodi/userdata/addon_data\plugin.video.metalliq\players
+**Mac** : /Users/<your_user_name>/Library/Application/Support/Kodi/userdata/addon_data\plugin.video.metalliq\players
 
-LibreELEC/OpenELEC : /storage/.kodi/userdata/addon_data/plugin.video.metalliq\players
+**LibreELEC/OpenELEC** : /storage/.kodi/userdata/addon_data/plugin.video.metalliq\players
 
-Windows : Start - type %APPDATA%\kodi\userdata\addon_data\plugin.video.metalliq\players 
+**Windows** : Start - type %APPDATA%\kodi\userdata\addon_data\plugin.video.metalliq\players 
 
 
 - Optionel : Ensuite vous n'avez plus qu'a suivre le reste du tutoriel (https://howtomediacenter.com/en/metalliq-kodi-addon-library-integration/ ) 
