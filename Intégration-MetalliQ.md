@@ -1,5 +1,7 @@
 Tuto installer MetalliQ by @Arias800
 
+NE MARCHE POTENTIELLEMENT PAS SUR UNE VERSION ULTÉRIEURE A KODI 16x
+
 - Installer Metalliq : [tuto d'installation](https://howtomediacenter.com/en/metalliq-kodi-addon-library-integration/)
 
 - [Télécharger le fichier json d'intégration](https://github.com/Arias800/zonal.vstream.o.metalliq.json/raw/master/zonal.vstream.o.metalliq.json)
