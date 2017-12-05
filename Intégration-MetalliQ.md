@@ -1,6 +1,6 @@
-Tuto installer MetalliQ by @Arias800
+***Tuto installer MetalliQ by @Arias800***
 
-NE MARCHE POTENTIELLEMENT PAS SUR UNE VERSION ULTÉRIEURE A KODI 16x
+****L' ajout à la médiathèque ne fonctionneras pas sur KODI 16x****
 
 - Installer Metalliq : [tuto d'installation](https://howtomediacenter.com/en/metalliq-kodi-addon-library-integration/)
 
