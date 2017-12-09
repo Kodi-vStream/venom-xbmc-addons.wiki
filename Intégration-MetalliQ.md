@@ -4,7 +4,7 @@
 
 - Installer Metalliq : [tuto d'installation](https://howtomediacenter.com/en/metalliq-kodi-addon-library-integration/)
 
-- [Télécharger le fichier json d'intégration](https://github.com/Arias800/zonal.vstream.o.metalliq.json/raw/master/zonal.vstream.o.metalliq.json)
+- [Télécharger le fichier json d'intégration (maj le 09/12/17)](https://github.com/Arias800/zonal.vstream.o.metalliq.json/raw/master/zonal.vstream.o.metalliq.json)
 
 - Copier le fichier zonal.vstream.o.metalliq.json dans le dossier **player** :
 
