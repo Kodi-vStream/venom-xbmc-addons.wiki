@@ -15,4 +15,12 @@ curl -i \
 
 http://localhost:8080/ ou localhost peux être l'ip de votre Kodi.
 
+**Fonctionnement:**
+
+- Créer un fichier json.sh avec le code si dessus.
+- (Linux) Dans un terminal executer : bash /cible du fichier/json.sh.
+- (windows) Aucune idée.
+
+
+
 Merci a @thib5 pour ce code.
