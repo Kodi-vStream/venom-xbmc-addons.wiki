@@ -4,7 +4,7 @@
 #texte recherche
 TEXT='avatar'
 
-#categorie 1 film - 2 serie - 3 manga - 4 divers
+#categorie 1 Films - 2 Séries et Mangas - 3 Divers
 CAT='1'
 
 curl -i \
