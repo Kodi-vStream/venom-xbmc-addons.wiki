@@ -94,38 +94,4 @@ curl -i \
 -X POST --data '{"jsonrpc":"2.0","method":"GUI.ActivateWindow","params":{"window":"videos","parameters":["plugin://plugin.video.vstream/?function=searchMovie&sCat='"$categorie"'&searchtext='"$text"'&site=globalSearch"]},"id":"1"}}' http://${ip}:${port}/jsonrpc?request=
 ```
 
-### Script Php par thib5 ###
-```php
-<?php
-function Vstream($Film) {
-$url = "http://192.168.1.2:8080/jsonrpc?request=";
-$data = '{"jsonrpc":"2.0","method":"GUI.ActivateWindow","params":{"window":"videos","parameters":["plugin://plugin.video.vstream/?function=searchMovie&sCat=1&searchtext='.$Film.'&site=globalSearch"]},"id":"1"}}';
-$options = array( 'http' => array(
-                  'header'  => "Content-Type: application/json\r\n",
-                  'method'  => 'POST',
-                  'content' => $data));
-$context  = stream_context_create($options);
-$result = file_get_contents($url, false, $context);
-return $result;
-echo str_replace(" "," ",$Film);
-echo $Film;
-
-}
-$curl = curl_init();
-// Set some options - we are passing in a useragent too here
-curl_setopt_array($curl, array(
-    CURLOPT_RETURNTRANSFER => 1,
-    CURLOPT_URL => 'http://',
-    CURLOPT_USERAGENT => 'Codular Sample cURL Request'
-));
-// Send the request & save response to $resp
-$resp = curl_exec($curl);
-// Close request to clear up some resources
-curl_close($curl);
-
-Vstream($resp)
-
-?>
-```
-
 Vous pouvez retrouver la conversation : https://github.com/Kodi-vStream/venom-xbmc-addons/issues/1966
