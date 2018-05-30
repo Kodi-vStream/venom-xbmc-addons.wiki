@@ -10,7 +10,7 @@ vStream propose plusieurs outils pour vous aider.
 
 1. **Mise à jour auto** (case désactivée): Affiche une information sur le jour et l'heure de la prochaine recherche de mise à jour.
 
-2. **Upload Kodi log** : Upload automatiquement votre log sur Slexy vous pouvez par la suite simplement nous transmettre l'ID vous étant donner en popup. Votre log http://slexy.org/view/+ votre ID
+2. **Upload Kodi log** : (activer le mode debug de Kodi avant de nous fournir votre log) Upload automatiquement votre log sur Slexy vous pouvez par la suite simplement nous transmettre l'ID vous étant donner en popup. Votre log http://slexy.org/view/+ votre ID
 
 3. **Supprimer une BDD** : Supprime une par une les BDD par sélection (Historique, Résumé, Marquer vue, Favorite, download)
 
