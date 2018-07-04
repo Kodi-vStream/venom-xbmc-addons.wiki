@@ -6,7 +6,7 @@ créer une releases (Draft news release) Target Beta.
 
 L'important c'est le Tag toujours suivre la logique des numéros pour la version 0.6.3 ont peux faire des mise a jour rapide TAG 0.6.31 ou 0.6.311 L'addon vas vérifier la dernières release et comparer la version installé a celle proposer pour tous l'addon y a plus de limiter de site et host.
 
-
+---------------------------------------------------------------------------
 
 1) Toujours modifier les sites et les hosts sur la branche Beta.
 
