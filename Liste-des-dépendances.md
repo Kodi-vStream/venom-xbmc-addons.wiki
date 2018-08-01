@@ -1,12 +1,8 @@
-script.module.metahandler
-
 xbmc.python
 
 script.module.urlresolver
 
 script.module.simplejson
-
-script.common.plugin.cache
 
 script.module.parsedom
 
