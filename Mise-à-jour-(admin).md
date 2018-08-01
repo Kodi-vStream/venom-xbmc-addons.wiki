@@ -1,13 +1,39 @@
-Nouvelle méthode en test : 
+# mise à jour rapide
 
-J'ai pas fait de test sur Master pour le moment sur bêta.
+### 1. Faire un Pull Requests sur master (pour sécuriser le code)
 
-créer une releases (Draft news release) Target Beta.
+https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 
-L'important c'est le Tag toujours suivre la logique des numéros pour la version 0.6.3 ont peux faire des mise a jour rapide TAG 0.6.31 ou 0.6.311 L'addon vas vérifier la dernières release et comparer la version installé a celle proposer pour tous l'addon y a plus de limite de site et host.
+### 2. Créer une releases (Draft news release) 
+
+https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
+
+- Tag Version `exemple: 0.6.31`
+- Target Beta.
+- Release Title `exemple : Version 0.6.31`
+- Describle this release : 
+`## ATTENTION : Ceci est une mise à jour automatique il n'y a pas de Zip.`
+
+**Important**: Le (Tag version) doit toujours suivre la logique des numéros.
+- Pour une version mensuel 0.6.4, 0.6.5 ont peux faire 9 mise à jour rapide.
+- Exemple pour la version 0.6.3 ont peux faire des mise à jour rapide 0.6.31, 0.6.32 ect..
+
+### 3. Comment ça fonctionne : 
+- L'addon vas vérifier **tous les 3 jours** la dernières release.
+
+https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/releases/latest
+
+- Puis comparer la version installé a celle proposer pour tous l'addon y a plus de limite de site et host.
+
+https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/OLD...NEWS
+
+**exemple:**
+
+https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/0.6.5...0.6.52
 
 ---------------------------------------------------------------------------
 
+# Obsolète
 1) Toujours modifier les sites et les hosts sur la branche Beta.
 
 2) Mettre à jour les fichiers .py site/ et host/ sur Master par un pull request
