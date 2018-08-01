@@ -8,5 +8,4 @@ script.module.parsedom
 
 plugin.video.youtube
 
-
-et Sqllite 3 pour l'historique en option donc.
+Sqllite 3
