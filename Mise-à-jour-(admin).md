@@ -1,5 +1,3 @@
-# mise à jour rapide
-
 ### 1. Faire un Pull Requests sur master (pour sécuriser le code)
 
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
