@@ -1,1 +1,1 @@
-Welcome to the venom-xbmc-addons wiki!
+Le Wiki ce trouve sur https://vstream.ga/
