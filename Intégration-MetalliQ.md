@@ -1,1 +1,0 @@
-Déplacer : http://vstream.ga/docs/metalliq/
