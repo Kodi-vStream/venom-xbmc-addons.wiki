@@ -35,23 +35,23 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/0.6.5...0.6.
 
 ## Mise à jour total
 
-- Verifier plugin.video.vstream/resources/settings.xml
+- Verifier **plugin.video.vstream/resources/settings.xml**
 
 `<setting visible="false" id="plugin_adkami_com" type="bool" label="ADKami" default="true"/>`
 
 Tous les sites doivent être présent ou supprimer s'il n'existe plus.Id du site correspond toujours a **plugin_NOMDUFICHIER**
 
-- Modifier plugin.video.vstream/addon.xml
+- Modifier **plugin.video.vstream/addon.xml**
 
 `<addon id="plugin.video.vstream" name="vStream" version="0.6.9" provider-name="Venom,TmpName,Johngf,Arias800">`
 
-Il suffis de modifier la version toujours en trois chiffre 0.7.0 par exemple.
+Il suffis de modifier la version toujours en trois chiffre **0.7.0** par exemple.
 
-Lancer addons_xml_generator.py dans un IDLE et run le script (supporte python 2&3).
+Lancer **addons_xml_generator.py** dans un IDLE et run le script (supporte python 2&3).
 
-- Verifier que addons.xml (ATTENTION addons et pas addon celui de la racine du github) est était modifier avec la bonne version.
+- Verifier que **addons.xml** (ATTENTION addons et pas addon celui de la racine du github) est était modifier avec la bonne version.
 
-- Verifier que addons.xml.md5 et était modifier.
+- Verifier que **addons.xml.md5** et était modifier.
 
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version** (pas de .pyo) (pas de fichier hosters/trash et sites/trash)
 
