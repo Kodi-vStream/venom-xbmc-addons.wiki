@@ -1,1 +1,1 @@
-Le Wiki ce trouve sur https://kodi-vstream.github.io/
+Le Wiki se trouve sur https://kodi-vstream.github.io/
