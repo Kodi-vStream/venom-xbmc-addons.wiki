@@ -47,7 +47,7 @@ Tous les sites doivent être présent ou supprimer s'il n'existe plus. L'id du s
 
 Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple.
 
-Lancer **addons_xml_generator.py** dans un IDLE et run le script (supporte python 2&3).
+Lancer **addons_xml_generator.py** dans un IDE et run le script (supporte python 2&3).
 
 - Vérifier que **addons.xml** (ATTENTION addons et pas addon celui de la racine du github) ait était modifier avec la bonne version.
 
