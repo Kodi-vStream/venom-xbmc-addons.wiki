@@ -33,6 +33,7 @@ Cocher 'PyDev' puis **Next** jusqu'à **Finish**
 A REFAIRE APRES LES MISES A JOUR DE KODI (De 17.6 à 18.4 ou de 18.5 à 18.6 par exemple)
 
 **SPECIAL WINDOWS**
+
 Copier le dossier PySrc, depuis Pydev dans l'installation d'eclipse, vers le dossier \python\lib\ de KODI.
 
 ![image](https://user-images.githubusercontent.com/47307622/74786603-6aa15800-52ad-11ea-9126-2f2d6705db28.png)
@@ -118,7 +119,8 @@ Appuyer sur le petit cafard vert (CELUI AVEC LE 'p'), le _Debug Server_ doit dé
 
 ![image](https://user-images.githubusercontent.com/47307622/74788287-9fafa980-52b1-11ea-98c3-c567f1294812.png)
 
-Lancer KODI
+Lancer KODI.
+
 En arrivant dans Vstream, un premier arrêt va arriver : 
 
 ![image](https://user-images.githubusercontent.com/47307622/74788448-0a60e500-52b2-11ea-88e7-bda7bcab965f.png)
