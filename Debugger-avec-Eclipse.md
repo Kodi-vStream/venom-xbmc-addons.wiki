@@ -74,6 +74,7 @@ Utiliser le bouton : **Browse for Python**, et aller chercher votre installation
 **6 - Configurer l'environnement Eclipse**
 
 Ajouter la perspective PyDev : 
+
 ![image](https://user-images.githubusercontent.com/47307622/74784533-658dda00-52a8-11ea-94bf-5d4d962e5892.png)
 
 Ajout des boutons pour démarrer / arrêter le debug
@@ -105,19 +106,18 @@ Et **Finish**
 
 Modifier le fichier default.py pour déclarer le chemin des sources PyDev : 
 
-![image](https://user-images.githubusercontent.com/47307622/74787242-f8317780-52ae-11ea-96f9-5670d5a46687.png)
-
+![image](https://user-images.githubusercontent.com/47307622/82496710-72aba680-9aed-11ea-9416-faf86b21652a.png)
 
 
 **8 - Debugger Vstream**
 
 Modifier le fichier default.py mettre 
-`REMOTE_DBG = True`
+`DEBUG = True`
 -> enregistrer le fichier
 
 Appuyer sur le petit cafard vert (CELUI AVEC LE 'p'), le _Debug Server_ doit démarrer.
 
-![image](https://user-images.githubusercontent.com/47307622/74788287-9fafa980-52b1-11ea-98c3-c567f1294812.png)
+![image](https://user-images.githubusercontent.com/47307622/82497102-07160900-9aee-11ea-9bfe-5f1edd0aace3.png)
 
 Lancer KODI.
 
@@ -136,5 +136,16 @@ F8 pour exécuter le code (jusqu'au prochain point d'arret s'il y en a)
 **9 - Arreter le Debug**
 
 Arrêter le _Python Server_ ne suffit pas, il faut remettre : 
-`REMOTE_DBG = False`
+`DEBUG = False`
+
+
+**10 - ASTUCES**
+
+Astuce 1 - 
+Il est possible d'activer le DEBUG à tout moment lorsque que KODI est déjà lancé.
+Ainsi, il est plus rapide de lancer KODI sans le DEBUG, naviguer jusqu'au lien à tester, et activer DEBUG=True juste avant le dernier clic.
+
+Astuce 2 - 
+Au bout d'un certain temps, d'un certain nombre d’arrêts sur les points d’arrêt, le "debug server" commence à être fatigué (met du temps à répondre). En laissant DEBUG=True et KODI lancé, vous arrêtez le server et vous le relancez par les deux boutons pydev "Stop the debugger server" et "start the pydev server".
+
 
