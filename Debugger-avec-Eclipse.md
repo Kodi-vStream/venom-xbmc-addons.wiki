@@ -148,4 +148,7 @@ Ainsi, il est plus rapide de lancer KODI sans le DEBUG, naviguer jusqu'au lien �
 Astuce 2 - 
 Au bout d'un certain temps, d'un certain nombre d’arrêts sur les points d’arrêt, le "debug server" commence à être fatigué (met du temps à répondre). En laissant DEBUG=True et KODI lancé, vous arrêtez le server et vous le relancez par les deux boutons pydev "Stop the debugger server" et "start the pydev server".
 
-
+Astuce 3 - 
+Eclipse réagit mal lorsqu'on supprime un point d’arrêt alors que le code est arrêté. 
+La solution est alors de désactiver le point d'arrêt plutôt que de le supprimer. 
+Avec un clic-droit sur le point d'arrêt : "Disable BreakPoint". On le réactive de la même façon avec "Enable BreakPoint".
