@@ -138,8 +138,7 @@ Titre de la vidéo, tel qu'il apparaîtra dans vStream.
 
 #### URLS
 
-Les liens directs vers la vidéo.
-
+Les liens directs vers la vidéo.<br>
 Par exemple : 
 
 ```
@@ -157,7 +156,7 @@ film, De chair et d'os;['https://uptobox.com/dcetdo23', 'http://123.234.456.678/
 ```
 
 
-Fournisseur unique
+_**Fournisseur unique**_
 
 Si toutes vos vidéos sont hébergées chez le même fournisseur, vous pouvez préciser le préfixe pour ne pas avoir à le donner dans chaque URL.
 URLS = 'http://AdresseHebergeur/'
@@ -397,7 +396,7 @@ modeTMDB = 2
 
 #### EXPORT DE FILMS CSV
 
-**L'import csv n'est possible que pour les films !**
+_**L'import csv n'est possible que pour les films !**_
 
 ```
 [Config]
@@ -449,7 +448,7 @@ Avant de lancer le programme, vous devez modifier le fichier **\Build\config\mak
 
 Ci-dessous l'ensemble des paramètres ajustable du fichier.
  
-[Config]
+[Config]<br>
 
 name = MonCompte
 ```
@@ -501,14 +500,11 @@ Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt<br>
 # LÉO,,https://uptobox.com/user_public?hash=..........
 ```
 
-listeFolderFilms_%s.txt"
-
-
-
 
 [Extract]
-film = 1
+film = 1<br>
 serie = 1
+
 ```
 # Pour activer le type de contenu à extraire (1 pour extraire, sinon 0)
 ```
@@ -539,7 +535,7 @@ tout auto avec filtrage année
 ////
 
 
-[Fournisseur]
+[Fournisseur]<br>
 url = https://uptobox.com/
 
 ```
@@ -554,9 +550,9 @@ film = FILMS
 # Avec le mode stockage= 2, nom des repertoires sur le compte uptobox
 ```
 
-[RempSerie]
-^got\. = Game Of Throne
-^gxoxt\. = Game Of Thrones
+[RempSerie]<br>
+^got\. = Game Of Throne<br>
+^gxoxt\. = Game Of Thrones<br>
 ^tgp = The Good Place
 
 ```
@@ -566,7 +562,7 @@ film = FILMS
 
 **Retrouver dans le fichier "resultMap.csv", les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média (film ou série).**
 
-[Logger]
+[Logger]<br>
 niveau = info
 ```
 # Niveau d'information dans les log.
@@ -576,24 +572,26 @@ niveau = info
 
 
 #### FICHIERS CREES
-Avec le parametre "name = test", les fichiers générés seront : 
+Avec le parametre "name = test", les fichiers générés seront : <br>
 
-extract_test.txt => Fichier au format pastebin pour les films
-extractSerie_test.txt => Fichier au format pastebin pour les séries
-mediaVstream_test.bd => historique des recherches TMDB, évite de rechercher de nouveau lors des prochaines extractions
-errorFilm.txt => liste des films sans resultat de recherche TMDB
-errorSerie.txt => liste des séries sans resultat de recherche TMDB, ou répertoire publique vide
-resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média (film ou série)
+Dans le dossier \extractPastebin\ : 
+
+- extract_test.txt => Fichier au format pastebin pour les films
+- extractSerie_test.txt => Fichier au format pastebin pour les séries
+- mediaVstream_test.bd => historique des recherches TMDB, évite de rechercher de nouveau lors des prochaines extractions
+- errorFilm.txt => liste des films sans resultat de recherche TMDB
+- errorSerie.txt => liste des séries sans resultat de recherche TMDB, ou répertoire publique vide
+- resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média (film ou série)
 
 
 
 
-#AVERTISSEMENT
+# RAPPEL
 
-Il peut être important de choisir son hebergeur en fonction du pays de résidence de ses serveurs.
+Il peut être important de choisir son hébergeur en fonction du pays de résidence de ses serveurs.
 
-https://www.phonandroid.com/hadopi-savoue-desarmee-face-aux-nouveaux-moyens-de-piratage.html
-https://www.zoneadsl.com/dossiers/maison-connectee/hadopi-les-pieges-a-eviter-et-comment-contourner-la-loi.html
-https://www.aeres-evaluation.fr/risques-telechargement-ddl-torrent/
+https://www.phonandroid.com/hadopi-savoue-desarmee-face-aux-nouveaux-moyens-de-piratage.html<br>
+https://www.zoneadsl.com/dossiers/maison-connectee/hadopi-les-pieges-a-eviter-et-comment-contourner-la-loi.html<br>
+https://www.aeres-evaluation.fr/risques-telechargement-ddl-torrent/<br>
 https://syskb.com/meilleurs-sites-telechargement-direct/ (dernier paragraphe)
 
