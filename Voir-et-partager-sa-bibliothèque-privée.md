@@ -28,13 +28,12 @@ Et vous remplissez ensuite le fichier selon ces champs.
 
 Vos fichiers sont stockés sur UptoBox, utilisez directement cet outil pour générer le PasteBin :
 
-=> L'OUTIL ICI !!!
-https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil
+=> [L'OUTIL ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
 
 L'outil permet également d'importer depuis un simple fichier csv constitué des titres de films et des liens.
 
-https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil
+=> [L'OUTIL ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
 
 Dans vStream, rendez vous sur la source PasteBin.
@@ -43,6 +42,11 @@ Saisissez le code du pasteBin.
 Par exemple, pour un pasteBin à l'adresse http://pastebin.com/abcxyz456, vous devez saisir : abcxyz456
 Puis, donner une description à votre lien.
 Cela permet de facilement l'identifier lorsque vous aurez rentré plusieurs liens.
+
+
+Avec un compte pasteBin, vous pouvez mettre à jour un pasteBin existant.
+Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.
+Et de devoir partager le nouvel  identifiant.
 
 
 **Métadonnées**
@@ -94,12 +98,13 @@ film;De chair et d'os;;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRE
 ## PARAMETRES AVANCÉS
 
 => Voir plus bas l'utilisation d'un outil qui permet de renseigner automatiquement tous ces champs !
+[L'OUTIL ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
 
 ### CHAMPS
 
 Voici la liste des champs disponibles : 
--    CAT      # (Optionnel) - Catégorie 'film', 'serie' (Film par défaut)
+-    CAT      # (optionnel) - Catégorie 'film', 'serie' (Film par défaut)
 -    TMDB     # (optionnel) - Id TMDB
 -    TITLE    # Titre du film / série
 -    SAISON   # Saison pour les séries OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
@@ -211,10 +216,10 @@ Ces formats sont acceptés :
 
 Permet à vStream de regrouper les séries par saison.
 
-#### SAISON de films
+#### SAGA de films
 Champ optionnel.
 
-Pour un film, ce champ est utilisé pour renseigner la Saga, tel que :
+Pour un film, le champ **SAISON** est utilisé pour renseigner la Saga, tel que :
 Alien, James Bond, Mission impossible, Matrix, etc.
 
 
@@ -239,7 +244,7 @@ Le genre de la vidéo, tel que :
 Action, Aventure, Fantastique, Animation, Drame, Horreur, Comédie, etc.
 
 Une vidéo peut appartenir à plusieurs genre, on utilise alors des crochets :
-['Action', 'Aventure', 'Science-Fiction']
+`['Action', 'Aventure', 'Science-Fiction']`
 
 Par exemple : 
 ```
@@ -294,8 +299,10 @@ film;457943;Massacre au Pensionnat;;'https://uptobox.com/ph822vx1awyr'
 Un film peut appartenir à plusieurs groupes, il faut alors utiliser des crochets.
 Exemple : 
 
+```
 CAT;TMDB;TITLE;GROUPES;URLS
 film;301528;Toy Story 4;['Films enfants', 'DISNEY', 'PIXAR'];'https://uptobox.com/ay6sdsuroao7'
+```
 
 => vStream proposera le même film dans trois dossiers distincts.
 
@@ -343,12 +350,54 @@ Ou directement dans un dossier "Séries préférées".
 ## OUTIL
 
 Il existe un outil qui permet de créer automatiquement le format de ce fichier, à partir des sources :
-- Dossier UPTOBOX publique
 - Compte UPTOBOX privé
+- Dossier UPTOBOX publique
 - fichier CSV
 
 
-LINUX
+### PRINCIPE
+
+A partir d'un compte Uptobox ou d'un fichier csv, l'outil produit un fichier texte.
+Copier/colle le contenu du fichier dans un nouveau PasteBin.
+
+Avec un compte pasteBin, vous pouvez mettre à jour un pasteBin existant.
+Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.
+Et de devoir partager le nouvel  identifiant.
+
+
+Selon le contenu à générer (compte ou fichier csv, films ou séries), il est necessaire de préparer la configuration dans le fichier : 
+
+`Build\config\makePastebin.cfg`
+
+
+EXPORT DE FILMS UPTOBOX
+Exemple minimum pour une extraction de films depuis un compte UptoBox :
+
+```
+[Config]
+keyUpto = MonTokenUptoBox # RENSEIGNER ICI VOTRE TOKEN UPTOBOX
+
+[Extract]
+serie = 0
+film = 1
+stockage = 2
+#1=rep public Upto, 2=compte upto, 3= fichier csv
+
+modeTMDB = 2
+#0=mode manuel, 1= semi-automatique, 2 automatique
+
+[Fournisseur]
+url = https://uptobox.com/
+
+[RepDistant]
+film = FILMS
+```
+
+
+EXPORT DE SERIE CSV
+
+
+### Installation LINUX
 Procédure pour une utilisation sous Linux : 
 sudo apt-get install python3-tk
 virtualenv -p python3 --no-site-packages venvPastebin
@@ -362,20 +411,24 @@ Lancement :
 python main.py
 
 
-Windows
+### Installation Windows
 
 Téléchargeable ici pour Windows : 
-Vous devez le décompresser dans un chemin court qui ne comporte pas d'espace ni d'accent.
+Vous devez le décompresser dans un chemin court qui ne comporte ni d'espace ni d'accent.
 
-Programme : "main.exe" qui se trouve dans le dossier \build
+Programme : "main.exe" qui se trouve dans le dossier \build\
 
 
-Avant de lancer le programme, vous devez modifier le fichier makePastebin.cfg
+Avant de lancer le programme, vous devez modifier le fichier **makePastebin.cfg**
 selon les paramètres suivants :
 
 
+## PARAMETRES AVANCÉS
 
+L'ensemble des paramètres ajustable du fichier : 
+`Build\config\makePastebin.cfg`
 
+ 
 [Config]
 
 name = MonCompte
