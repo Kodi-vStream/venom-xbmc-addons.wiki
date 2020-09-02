@@ -15,10 +15,10 @@ Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
 Il suffit de faire un export de votre bibliothèque dans un fichier PasteBin.
 Vous n'avez plus qu'à déclarer l'identifiant PasteBin dans vStream et vous accéderez à vos fichiers.
 
-<u>=> Et vous pouvez partager cet identifiant PasteBin !</u>
+<u>=> Et n'oubliez pas de partager cet identifiant PasteBin !</u>
 
 
-# PRINCIPE
+## PRINCIPE
 
 Cela se passe sur http://pastebin.com
 
@@ -29,11 +29,12 @@ Et vous remplissez ensuite le fichier selon ces champs.
 Vos fichiers sont stockés sur UptoBox, utilisez directement cet outil pour générer le PasteBin :
 
 => L'OUTIL ICI !!!
+https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil
 
 
 L'outil permet également d'importer depuis un simple fichier csv constitué des titres de films et des liens.
 
-=> L'OUTIL ICI !!!
+https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil
 
 
 Dans vStream, rendez vous sur la source PasteBin.
@@ -44,15 +45,13 @@ Puis, donner une description à votre lien.
 Cela permet de facilement l'identifier lorsque vous aurez rentré plusieurs liens.
 
 
-
 **Métadonnées**
 
 N'oubliez pas d'activer les métadonnées dans les paramètres de l'extension vStream pour profiter d'une présentation avec les affiches et le synopsis de vos vidéos (films/séries/animes).
 
 
 
-
-# PRÉPARATION MANUELLE
+## PRÉPARATION MANUELLE
 
 
 Si vous n'utiliser pas l'outil pour préparer le fichier PasteBin,
@@ -60,64 +59,65 @@ ou si vous voulez modifier quelques informations manuellement,
 voici comment le fichier doit être constitué.
 
 
-## Déclarer des films
+### Déclarer des films
 
 Exemple minimum : 
 
-TITLE;URL
+```
+TITLE;URLS
 Le Maître du jeu;'https://uptobox.com/azerty123'
 De chair et d'os;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRENCH.HDRip.mkv'
-etc.
+```
 
 
-## Déclarer des séries
+### Déclarer des séries
 
 Exemple minimum : 
 
+```
 CAT;TITLE;SAISON;URLS
-serie;Dr House;01;{"S0E01": "https://uptobox.com/mqymtitn", "S01E02": "https://uptobox.com/xt41p4dxs", "S01E03": "https://uptobox.com/7cfereuyf", "S01E4": "https://uptobox.com/nap3q9dyd"}
+serie;Dr House;01;{"E01": "https://uptobox.com/mqymtitn", "E02": "https://uptobox.com/xt41p4dxs", "E03": "https://uptobox.com/7cfereuyf"}
+```
 
-
-## Déclarer des films et Séries
+### Déclarer des films et Séries
 
 Si vous déclarez des films et des séries dans le même fichier, le champ CAT est obligatoire, le champ SAISON peut rester vide pour les films.
  
- 
+```
 CAT;TITLE;SAISON;URLS
 serie;Dr House;01;{"S0E01": "https://uptobox.com/mqymtitn", "S01E02": "https://uptobox.com/xt41p4dxs", "S01E03": "https://uptobox.com/7cfereuyf", "S01E4": "https://uptobox.com/nap3q9dyd"}
 film;Le Maître du jeu;;'https://uptobox.com/azerty123'
 film;De chair et d'os;;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRENCH.HDRip.mkv'
-etc.
+```
 
 
-# Parametres avancées
+## PARAMETRES AVANCÉS
 
 => Voir plus bas l'utilisation d'un outil qui permet de renseigner automatiquement tous ces champs !
 
 
-## CHAMPS
+### CHAMPS
 
 Voici la liste des champs disponibles : 
-    CAT      # (Optionnel) - Catégorie 'film', 'serie' (Film par défaut)
-    TMDB     # (optionnel) - Id TMDB
-    TITLE    # Titre du film / série
-    SAISON   # Saison pour les séries (ex 'Saison 03' ou 'S03' ou '03' ou '3') OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
-    GROUPES  # (optionnel) - Groupes tel que "NETFLIX", "DISNEY", "Films enfants", "Mes films préférés"...
-    YEAR     # (optionnel) - Année
-    RES      # (optionnel) - Résolution (1080p, 4K, SD, 720, ...)
-    GENRES   # (optionnel) - Liste des genres
-    URLS     # Liste des liens, avec épisodes pour les séries
-    = 'HEBERGEUR' # (optionnel) - URL de l'hebergeur, pour éviter de le mettre dans chaque URL, ex : 'https://uptobox.com/'  
+-    CAT      # (Optionnel) - Catégorie 'film', 'serie' (Film par défaut)
+-    TMDB     # (optionnel) - Id TMDB
+-    TITLE    # Titre du film / série
+-    SAISON   # Saison pour les séries OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
+-    GROUPES  # (optionnel) - Groupes tel que "NETFLIX", "DISNEY", "Films enfants", "Mes films préférés"...
+-    YEAR     # (optionnel) - Année
+-    RES      # (optionnel) - Résolution (1080p, 4K, SD, 720, ...)
+-    GENRES   # (optionnel) - Liste des genres
+-    URLS     # Liste des liens, avec épisodes pour les séries
 
 
-### CAT
+#### CAT
 
 Si cette colonne n'est pas précisée, le contenu est considéré comme des films.
 Pour déclarer des séries, utiliser ce champ avec la valeur 'serie'.
 Pour déclarer des jap-animes, utiliser ce champ avec la valeur 'anime'.
 
 
-### TMDB
+#### TMDB
 Champ optionnel.
 
 
@@ -127,49 +127,59 @@ Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream
 Si cet identifiant n'est pas précisé, vStream fera une recherche à partir du nom du film (et de l'année si elle est précisée).
 
 
-### TITLE
+#### TITLE
 
 Titre de la vidéo, tel qu'il apparaitra dans vStream.
 
 
-### URLS
+#### URLS
 
 Les liens directs vers la vidéo.
 
 Par exemple : 
 
+```
 CAT, TITLE, URLS
 film, Le Maître du jeu;'https://uptobox.com/azerty123'
 film, De chair et d'os;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRENCH.HDRip.mkv'
+```
 
 
 Il est possible de donner plusieurs liens pour une même vidéo, il faut alors utiliser des crochets :
 
+```
 CAT, TITLE, URLS
 film, De chair et d'os;['https://uptobox.com/dcetdo23', 'http://123.234.456.678/private/de.chair.et.d.os.2019.FRENCH.HDRip.mkv']
+```
 
 
 Fournisseur unique
 
 Si toutes vos vidéos sont hebergées chez le même fournisseur, vous pouvez préciser le préfixe pour ne pas avoir à le donner dans chaque URL.
+URLS = 'http://AdresseHebergeur/'
 
 Exemple avec uptobox, si vous avez ceci :
 
+```
 CAT, TITLE, URLS
 film, Le Maître du jeu;'https://uptobox.com/azerty123'
 film, De chair et d'os;['https://uptobox.com/dcetdo23', 'https://uptobox.com/dcesfdsd24']
+```
 
 Vous pouvez également l'écrire :
-
+```
 CAT, TITLE, URLS=https://uptobox.com/
 film, Le Maître du jeu; 'azerty123'
 film, De chair et d'os; ['dcetdo23', 'dcesfdsd24']
+```
 
 Pour éviter que vos fichiers soient retrouver par des recherches sur le site PasteBin, vous pouver mettre des espaces dans cet URL : 
+```
 URLS=htt ps://up to box.c om/
+```
 
 
-YEAR
+#### YEAR
 Champ optionnel.
 
 Année de la vidéo.
@@ -179,7 +189,7 @@ Elle sert également à obtenir de meilleures résultats pour les métadonnées 
 => Cela permet à vStream de proposer une section "Films(Années)"
 
 
-RES
+#### RES
 Champ optionnel.
 Uniquement pour les films.
 
@@ -191,7 +201,7 @@ Pas de règles de nommages en particulier, voici des exemples :
 
 
 
-SAISON de séries
+#### SAISON de séries
 
 Pour une série (et animes), c'est le numéro de saison.
 Ces formats sont acceptés :
@@ -201,7 +211,7 @@ Ces formats sont acceptés :
 
 Permet à vStream de regrouper les séries par saison.
 
-SAISON de films
+#### SAISON de films
 Champ optionnel.
 
 Pour un film, ce champ est utilisé pour renseigner la Saga, tel que :
@@ -210,18 +220,20 @@ Alien, James Bond, Mission impossible, Matrix, etc.
 
 Exemple avec la saga "Alien" : 
 
+```
 CAT;TMDB;TITLE;SAISON;URLS
 film;348;Alien, le huitième passager;Alien;['https://uptobox.com/pxscvmhu2']
 film;679;Aliens, le retour;Alien;['https://uptobox.com/8ka7azqr']
 film;8077;Alien 3;Alien;['https://uptobox.com/4kbih0gr0']
 film;8078;Alien, la résurrection;Alien;['https://uptobox.com/by1qprknq']
 film;126889;Alien : Covenant;Alien;['https://uptobox.com/nl4q85eoq']
+```
 
 
 => Cela permet à vStream de proposer une section "Films(SAGA)"
 
 
-GENRES
+#### GENRES
 
 Le genre de la vidéo, tel que :
 Action, Aventure, Fantastique, Animation, Drame, Horreur, Comédie, etc.
@@ -230,24 +242,28 @@ Une vidéo peut appartenir à plusieurs genre, on utilise alors des crochets :
 ['Action', 'Aventure', 'Science-Fiction']
 
 Par exemple : 
+```
 CAT;TMDB;TITLE;YEAR;GENRES;URLS
 film;311324;La Grande muraille;2016;['Action', 'Aventure', 'Fantastique'];https://uptobox.com/9ehpwahrukzb
 film;293167;Kong : Skull Island;2017;['Action', 'Aventure', 'Fantastique'];https://uptobox.com/tk29o00mjsbo
+```
 
 
 L'utilisation des identifiants de genre de TMDB est supporté, ce qui donne pour l'exemple précedent : 
 ['Action', 'Aventure', 'Science-Fiction']
 => [28, 12, 14]
 
+```
 CAT;TMDB;TITLE;YEAR;GENRES;URLS
 film;311324;La Grande muraille;2016;[28, 12, 14];https://uptobox.com/9ehpwahrukzb
 film;293167;Kong : Skull Island;2017;[28, 12, 14];https://uptobox.com/tk29o00mjsbo
+```
 
 
 => Cela permet à vStream de proposer une section "Films(GENRES)"
 
 
-GROUPES
+#### GROUPES
 Champ optionnel.
 
 Permet de regrouper des films.
@@ -263,12 +279,14 @@ Un titre de groupe ne doit pas contenir le caractère ':'.
 Exemple avec le groupes "Films enfants" : 
 
 
+```
 CAT;TMDB;TITLE;GROUPES;URLS
 film;62211;Monstres Academy;"Films enfants";'https://uptobox.com/33q38ha42atu'
 film;150540;Vice-versa;"Films enfants";'https://uptobox.com/s422zpq3wu2a'
 film;127380;Le Monde de Dory;"Films enfants";'https://uptobox.com/4jwfgz2514s1'
 film;301528;Toy Story 4;"Films enfants";'https://uptobox.com/ay6sdsuroao7'
 film;457943;Massacre au Pensionnat;;'https://uptobox.com/ph822vx1awyr'
+```
 
 (Noter que le dernier n'est pas dans le groupe, le champ est resté vide)
 
@@ -295,9 +313,11 @@ Voici la syntaxe :
 
 Ce qui donne :
 
+```
 CAT;TMDB;TITLE;GROUPES;URLS
 film;62211;Monstres Academy;'Films enfants:PIXAR';'https://uptobox.com/33q38ha42atu'
 film;150540;Vice-versa;['Films enfants:PIXAR', 'Films enfants:DISNEY'];'https://uptobox.com/s422zpq3wu2a'
+```
 
 Ici, vous aurez un dossiers "Films enfants" qui contient les deux dossiers PIXAR et DISNEY.
 Dans le dossier DISNEY, il y aura le film "Monstres Academy". Dans le dossier "PIXAR", vous retrouverez les films "Monstres Academy" et "Vice-versa".
@@ -307,10 +327,12 @@ Il est possible de donner un alias au groupe "Films enfants", pour ne pas avoir 
 Par exemple, pour lui attribuer la lettre K (comme Kids), on définie cet alias dans l'entete.
 
 
+```
 CAT;TMDB;TITLE;SAISON;GROUPES={"K":"Films enfants","D":"Diffuseur"};URLS=https://uptobox.com/
 film;62211;Monstres Academy;Monstres & Cie;'K:DISNEY';'33q38ha42atu'
 film;150540;Vice-versa;;['K:PIXAR', 'K:DISNEY'];'s422zpq3wu2a'
 serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc3ylw", 2: "o696srice7d6", 3: "5yxalpd5ajhw", 4: "5dgk5oz1jtry", 5: "qwj694d3dqf8", 6: "sc7dbat916ya", 7: "rq5rzsbv0gk2"}
+```
 
 Pour accéder à la série "13 Reasons Why", il faudra passer par le dossier "Diffuseur", puis par le dossier "NETFLIX".
 Ou directement dans un dossier "Séries préférées".
@@ -318,7 +340,7 @@ Ou directement dans un dossier "Séries préférées".
 
 
 
-OUTIL
+## OUTIL
 
 Il existe un outil qui permet de créer automatiquement le format de ce fichier, à partir des sources :
 - Dossier UPTOBOX publique
@@ -357,32 +379,41 @@ selon les paramètres suivants :
 [Config]
 
 name = MonCompte
+```
 # Nom du fichier de sortie
 # Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
+```
 
 
 keyMovieDB = XXXX
+```
 #Key TMDB api, afin de produire les informations Genres, Saga, Année, classement par réalisateur, classement par diffuseur (Netflix, Amazon, Canal+, AppleTV+, etc.)
+```
 
 
 keyUpto = YYYY
+```
 # token de votre Compte Uptobox si vos fichiers sont stockés sur un compte Uptobox.
 # Pour préciser ce mode de stockage, vous dever positionner le parametre "stockage = 2" dans la section [extract] de ce fichier
+```
 
 lang = fr
+```
 # Langue de recherche sur TMDB
+```
 
 
 linkFolderFilm = https://uptobox.com/user_public?hash=………
+```
 # Uniquement pour les films,utilisez un fichier pour les séries.
 # L'URL du dossier publique qui contient les FILMS à extraire.
 # Pour préciser ce mode de stockage, vous dever positionner le parametre "stockage = 1" dans la section [extract] de ce fichier
+```
 
-
-# Vous pouvez également laisser ce paramètre vide et fournir un fichier qui contient une liste de dossiers publiques.
-# Séries : le fichier doit s'appeler : listeFolder_MonCompte.txt
-# Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt
-# (selon le paramètre 'name' définie ci-dessus)
+Vous pouvez également laisser ce paramètre vide et fournir un fichier qui contient une liste de dossiers publiques.
+Séries : le fichier doit s'appeler : listeFolder_MonCompte.txt
+Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt
+(selon le paramètre 'name' définie ci-dessus)
 
 !!!!!!
 !!!!!!
