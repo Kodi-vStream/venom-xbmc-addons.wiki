@@ -12,7 +12,7 @@ Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
 => Et vous voulez partager cette bibliothèque !
 
 
-Il suffit de faire un export de votre bibliothèque dans un fichier PasteBin.
+Il suffit de faire un export texte de votre bibliothèque dans un fichier PasteBin.
 Vous n'avez plus qu'à déclarer l'identifiant PasteBin dans vStream et vous accéderez à vos fichiers.
 
 <u>=> Et n'oubliez pas de partager cet identifiant PasteBin !</u>
@@ -26,17 +26,17 @@ Le fichier PasteBin doit contenir une ligne d’entête avec la liste des champs
 Et vous remplissez ensuite le fichier selon ces champs.
 
 
-Vos fichiers sont stockés sur UptoBox, utilisez directement cet outil pour générer le PasteBin :
+Vos fichiers sont stockés sur **UptoBox**, utilisez directement cet outil pour générer le PasteBin :
 
 => [L'OUTIL ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
 
-L'outil permet également d'importer depuis un simple fichier csv constitué des titres de films et des liens.
+L'outil permet également d'importer depuis un simple fichier `csv` constitué des titres de films et des liens.
 
 => [L'OUTIL ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
 
-Dans vStream, rendez vous sur la source PasteBin.
+Dans vStream, rendez vous ensuite sur la source **PasteBin**.
 Un menu propose : "Ajouter un lien PasteBin"
 Saisissez le code du pasteBin.
 Par exemple, pour un pasteBin à l'adresse http://pastebin.com/abcxyz456, vous devez saisir : abcxyz456
@@ -46,7 +46,7 @@ Cela permet de facilement l'identifier lorsque vous aurez rentré plusieurs lien
 
 Avec un compte pasteBin, vous pouvez mettre à jour un pasteBin existant.
 Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.
-Et de devoir partager le nouvel  identifiant.
+Et de devoir partager le nouvel identifiant.
 
 
 **Métadonnées**
@@ -56,7 +56,6 @@ N'oubliez pas d'activer les métadonnées dans les paramètres de l'extension vS
 
 
 ## PRÉPARATION MANUELLE
-
 
 Si vous n'utiliser pas l'outil pour préparer le fichier PasteBin,
 ou si vous voulez modifier quelques informations manuellement,
@@ -127,14 +126,14 @@ Champ optionnel.
 
 
 C'est la réference du film/série sur le site http://themoviedb.com
-Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream : Poster, synopsis, bande annonce, acteurs, films similaires, etc. (dans la fenetre Information du film).
+Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream : Poster, synopsis, bande annonce, acteurs, films similaires, etc. (dans la fenêtre Information du film).
 
-Si cet identifiant n'est pas précisé, vStream fera une recherche à partir du nom du film (et de l'année si elle est précisée).
+Si cet identifiant n'est pas précisé, vStream fera tout de même une recherche à partir du nom du film (et de l'année si elle est précisée).
 
 
 #### TITLE
 
-Titre de la vidéo, tel qu'il apparaitra dans vStream.
+Titre de la vidéo, tel qu'il apparaîtra dans vStream.
 
 
 #### URLS
@@ -160,7 +159,7 @@ film, De chair et d'os;['https://uptobox.com/dcetdo23', 'http://123.234.456.678/
 
 Fournisseur unique
 
-Si toutes vos vidéos sont hebergées chez le même fournisseur, vous pouvez préciser le préfixe pour ne pas avoir à le donner dans chaque URL.
+Si toutes vos vidéos sont hébergées chez le même fournisseur, vous pouvez préciser le préfixe pour ne pas avoir à le donner dans chaque URL.
 URLS = 'http://AdresseHebergeur/'
 
 Exemple avec uptobox, si vous avez ceci :
@@ -178,7 +177,7 @@ film, Le Maître du jeu; 'azerty123'
 film, De chair et d'os; ['dcetdo23', 'dcesfdsd24']
 ```
 
-Pour éviter que vos fichiers soient retrouver par des recherches sur le site PasteBin, vous pouver mettre des espaces dans cet URL : 
+Pour éviter que vos fichiers soient retrouver par des recherches sur le site PasteBin, vous pouvez mettre des espaces dans cette URL : 
 ```
 URLS=htt ps://up to box.c om/
 ```
@@ -188,8 +187,9 @@ URLS=htt ps://up to box.c om/
 Champ optionnel.
 
 Année de la vidéo.
-Elle permet le classements des vidéos par années.
-Elle sert également à obtenir de meilleures résultats pour les métadonnées (si vous n'avez pas préciser l'ID TMDB).
+Cela permet le classement des vidéos par années.
+D'avoir un trie des dossiers par date.
+Et sert également à obtenir de meilleures résultats pour les métadonnées (si vous n'avez pas préciser l'ID TMDB).
 
 => Cela permet à vStream de proposer une section "Films(Années)"
 
@@ -204,6 +204,8 @@ Pas de règles de nommages en particulier, voici des exemples :
 
 => Les films seront regroupés par résolution dans une section "Films(Résolutions)"
 
+L'outil de génération calcule automatiquement cette valeur en débridant le lien.
+(Plusieurs passes sont nécessaires car le débridage est réalisé par bloc)
 
 
 #### SAISON de séries
@@ -215,6 +217,7 @@ Ces formats sont acceptés :
 * 2
 
 Permet à vStream de regrouper les séries par saison.
+
 
 #### SAGA de films
 Champ optionnel.
@@ -231,9 +234,7 @@ film;348;Alien, le huitième passager;Alien;['https://uptobox.com/pxscvmhu2']
 film;679;Aliens, le retour;Alien;['https://uptobox.com/8ka7azqr']
 film;8077;Alien 3;Alien;['https://uptobox.com/4kbih0gr0']
 film;8078;Alien, la résurrection;Alien;['https://uptobox.com/by1qprknq']
-film;126889;Alien : Covenant;Alien;['https://uptobox.com/nl4q85eoq']
 ```
-
 
 => Cela permet à vStream de proposer une section "Films(SAGA)"
 
@@ -243,7 +244,7 @@ film;126889;Alien : Covenant;Alien;['https://uptobox.com/nl4q85eoq']
 Le genre de la vidéo, tel que :
 Action, Aventure, Fantastique, Animation, Drame, Horreur, Comédie, etc.
 
-Une vidéo peut appartenir à plusieurs genre, on utilise alors des crochets :
+Une vidéo peut appartenir à plusieurs genre, il faut alors utiliser des crochets :
 `['Action', 'Aventure', 'Science-Fiction']`
 
 Par exemple : 
@@ -254,9 +255,8 @@ film;293167;Kong : Skull Island;2017;['Action', 'Aventure', 'Fantastique'];https
 ```
 
 
-L'utilisation des identifiants de genre de TMDB est supporté, ce qui donne pour l'exemple précedent : 
-['Action', 'Aventure', 'Science-Fiction']
-=> [28, 12, 14]
+L'utilisation des identifiants de genre de TMDB est supportée, ce qui donne pour l'exemple précedent : 
+['Action', 'Aventure', 'Science-Fiction'] => [28, 12, 14]
 
 ```
 CAT;TMDB;TITLE;YEAR;GENRES;URLS
@@ -309,7 +309,7 @@ film;301528;Toy Story 4;['Films enfants', 'DISNEY', 'PIXAR'];'https://uptobox.co
 
 Deuxième niveau
 
-Il est possible de définir un deuxième niveau hierarchique.
+Il est possible de définir un deuxième niveau hiérarchique.
 Il faut utiliser le séparateur ':'.
 
 Si vous voulez que les dossiers PIXAR et DISNEY soient regroupés dans un premier dossier nommé "Films enfants".
@@ -330,19 +330,23 @@ Ici, vous aurez un dossiers "Films enfants" qui contient les deux dossiers PIXAR
 Dans le dossier DISNEY, il y aura le film "Monstres Academy". Dans le dossier "PIXAR", vous retrouverez les films "Monstres Academy" et "Vice-versa".
 
 
-Il est possible de donner un alias au groupe "Films enfants", pour ne pas avoir à le répeter.
-Par exemple, pour lui attribuer la lettre K (comme Kids), on définie cet alias dans l'entete.
+Il est possible de donner un alias au groupe "Films enfants", pour ne pas avoir à le répéter.
+Par exemple, pour lui attribuer la lettre K (comme Kids), on définie cet alias dans l'entête.
 
 
 ```
 CAT;TMDB;TITLE;SAISON;GROUPES={"K":"Films enfants","D":"Diffuseur"};URLS=https://uptobox.com/
 film;62211;Monstres Academy;Monstres & Cie;'K:DISNEY';'33q38ha42atu'
 film;150540;Vice-versa;;['K:PIXAR', 'K:DISNEY'];'s422zpq3wu2a'
-serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc3ylw", 2: "o696srice7d6", 3: "5yxalpd5ajhw", 4: "5dgk5oz1jtry", 5: "qwj694d3dqf8", 6: "sc7dbat916ya", 7: "rq5rzsbv0gk2"}
+serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc3ylw", 2: "o696srice7d6", 3: "5yxalpd5ajhw"}
 ```
 
 Pour accéder à la série "13 Reasons Why", il faudra passer par le dossier "Diffuseur", puis par le dossier "NETFLIX".
 Ou directement dans un dossier "Séries préférées".
+
+
+L'outil de génération automatique produit automatiquement ces regroupements : 
+
 
 
 
