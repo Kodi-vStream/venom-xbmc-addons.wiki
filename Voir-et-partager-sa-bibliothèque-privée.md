@@ -3,8 +3,8 @@
 **EN COURS DE CONSTRUCTION**
 
 
-Vous voulez voir sur vStream votre bibliothèque que vous entretenez sur :
-- un hebergeur (UpToBox, 1fichier, Uploaded, etc.)
+Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
+- un hebergeur (UptoBox, 1fichier, Uploaded, etc.)
 - un débrideur (AllDebrid, debrid-file.com, etc.)
 - en FTP
 - etc.
@@ -13,15 +13,14 @@ Vous voulez voir sur vStream votre bibliothèque que vous entretenez sur :
 
 
 Il suffit de faire un export de votre bibliothèque dans un fichier PasteBin.
-
 Vous n'avez plus qu'à déclarer l'identifiant PasteBin dans vStream et vous accéderez à vos fichiers.
 
-Et vous pouvez partager cet identifiant PasteBin !
+<u>=> Et vous pouvez partager cet identifiant PasteBin !</u>
 
 
-COMMENT FAIRE
+# PRINCIPE
 
-cela se passe sur http://pastebin.com
+Cela se passe sur http://pastebin.com
 
 Le fichier PasteBin doit contenir une ligne d’entête avec la liste des champs dont vous disposez.
 Et vous remplissez ensuite le fichier selon ces champs.
@@ -46,14 +45,14 @@ Cela permet de facilement l'identifier lorsque vous aurez rentré plusieurs lien
 
 
 
-Métadonnées
+**Métadonnées**
 
 N'oubliez pas d'activer les métadonnées dans les paramètres de l'extension vStream pour profiter d'une présentation avec les affiches et le synopsis de vos vidéos (films/séries/animes).
 
 
 
 
-PRÉPARATION MANUELLE
+# PRÉPARATION MANUELLE
 
 
 Si vous n'utiliser pas l'outil pour préparer le fichier PasteBin,
@@ -61,7 +60,7 @@ ou si vous voulez modifier quelques informations manuellement,
 voici comment le fichier doit être constitué.
 
 
-Déclarer des films
+## Déclarer des films
 
 Exemple minimum : 
 
@@ -71,7 +70,7 @@ De chair et d'os;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRENCH.HD
 etc.
 
 
-Déclarer des séries
+## Déclarer des séries
 
 Exemple minimum : 
 
@@ -79,7 +78,7 @@ CAT;TITLE;SAISON;URLS
 serie;Dr House;01;{"S0E01": "https://uptobox.com/mqymtitn", "S01E02": "https://uptobox.com/xt41p4dxs", "S01E03": "https://uptobox.com/7cfereuyf", "S01E4": "https://uptobox.com/nap3q9dyd"}
 
 
-Déclarer des films et Séries
+## Déclarer des films et Séries
 
 Si vous déclarez des films et des séries dans le même fichier, le champ CAT est obligatoire, le champ SAISON peut rester vide pour les films.
  
@@ -91,12 +90,12 @@ film;De chair et d'os;;'http://123.234.456.678/private/de.chair.et.d.os.2019.FRE
 etc.
 
 
-Parametres avancées
+# Parametres avancées
 
 => Voir plus bas l'utilisation d'un outil qui permet de renseigner automatiquement tous ces champs !
 
 
-CHAMPS
+## CHAMPS
 
 Voici la liste des champs disponibles : 
     CAT      # (Optionnel) - Catégorie 'film', 'serie' (Film par défaut)
@@ -111,16 +110,14 @@ Voici la liste des champs disponibles :
     = 'HEBERGEUR' # (optionnel) - URL de l'hebergeur, pour éviter de le mettre dans chaque URL, ex : 'https://uptobox.com/'  
 
 
-
-CAT
+### CAT
 
 Si cette colonne n'est pas précisée, le contenu est considéré comme des films.
 Pour déclarer des séries, utiliser ce champ avec la valeur 'serie'.
 Pour déclarer des jap-animes, utiliser ce champ avec la valeur 'anime'.
 
 
-
-TMDB
+### TMDB
 Champ optionnel.
 
 
@@ -130,12 +127,12 @@ Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream
 Si cet identifiant n'est pas précisé, vStream fera une recherche à partir du nom du film (et de l'année si elle est précisée).
 
 
-TITLE
+### TITLE
 
 Titre de la vidéo, tel qu'il apparaitra dans vStream.
 
 
-URLS
+### URLS
 
 Les liens directs vers la vidéo.
 
