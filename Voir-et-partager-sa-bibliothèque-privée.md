@@ -504,7 +504,7 @@ _**certification**_ = 16
 Définie l'age minimum (inclue) pour qu'un film soit extrait.
 Les films qui dépassent cette limite sont regroupés dans le fichier _**censure.txt**_
 
-**Vous êtes responsable de recopier les lignes de ce fichier dans votre PasteBin.**
+**Vous prenez la responsabilité de recopier les lignes de ce fichier dans votre PasteBin.**
 
 Les lignes en haut du PasteBin apparaissent en premier, il est conseillé de les ajouter à la fin.
 
@@ -557,11 +557,10 @@ Il doit être constitué des deux colonnes : Titre, url
 _**modeTMDB**_ = 0
 ```
 # Mode de traitement des résultats TMDB
-# 0 => mode manuel (une fenêtre s'ouvre pour choisir les médias si la recherche renvoie plusieurs résultats).
-# 1 => mode semi-automatique (une fenêtre s'ouvre pour choisir les médias si la recherche renvoie plus de 3 résultats).
-# 2 => mode automatique (prend le premier résultat trouvé).
+# 0 => mode manuel : une fenêtre s'ouvre pour choisir les médias si la recherche renvoie plusieurs résultats.
+# 1 => mode semi-automatique, prend le premier résultat trouvé si moins de 3 résultats, sinon propose une liste de sélection.
+# 2 => mode automatique : prend le premier résultat trouvé.
 ```
-
 
 _**[Fournisseur]**_<br>
 _**url**_ = https://uptobox.com/
