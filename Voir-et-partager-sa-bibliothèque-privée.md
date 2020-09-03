@@ -155,7 +155,7 @@ film; De chair et d'os;['https://uptobox.com/dcetdo23', 'http://123.234.456.678/
 ```
 
 
-_**Fournisseur unique**_
+<u>**Fournisseur unique**</u>
 
 Si toutes vos vidéos sont hébergées chez le même fournisseur, vous pouvez préciser le préfixe pour ne pas avoir à le donner dans chaque URL.<br>
 URLS = 'http://AdresseHebergeur/'
@@ -212,7 +212,7 @@ CAT; TITLE; RES; URLS=https://uptobox.com/
 film; De chair et d'os; ['1080p', '4K'], ['dcetdo23', 'dcesfdsd24']
 ```
 
-_**REMARQUE**_ : Les deux liens seront proposés dans chacun des dossiers.
+<u>**REMARQUE**</u> : Les deux liens seront proposés dans chacun des dossiers.
 
 
 #### _SAISON_ de séries
@@ -326,7 +326,7 @@ film;301528;Toy Story 4;['Films enfants', 'DISNEY', 'PIXAR'];'https://uptobox.co
 => vStream proposera le même film dans trois dossiers différents.
 
 
-Deuxième niveau
+**Deuxième niveau**
 
 Il est possible de définir un deuxième niveau hiérarchique.<br>
 Il faut utiliser le séparateur ':'.
@@ -364,8 +364,8 @@ Ou directement dans un dossier "Séries préférées".
 
 
 _L'outil UpToPaste (**U2P) produit automatiquement ces regroupements grâce aux informations TMDB :<br>_
-- Réalisateur
-- Diffuseur (NETFLIX, Canal+, OCS, AppleTV+, Disney+, ...)
+- Réalisateurs
+- Diffuseurs (NETFLIX, Canal+, OCS, AppleTV+, Disney+, ...)
 
 
 
@@ -387,8 +387,8 @@ Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.<br>
 Et de devoir partager le nouvel  identifiant.
 
 
-Selon le contenu à récupérer (compte ou fichier csv, films ou séries), il est nécessaire de préparer la configuration dans le fichier : 
-
+Selon le contenu à récupérer (compte ou fichier csv, films ou séries), <br>
+il est nécessaire de préparer la configuration dans le fichier <br>
 `Build\config\makePastebin.cfg`
 
 
