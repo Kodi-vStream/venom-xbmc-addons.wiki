@@ -438,7 +438,8 @@ modeTMDB = 2
 #0=mode manuel, 1= semi-automatique, 2 automatique
 
 # Le fichier csv doit se nommer filesFilms_mesFilms.csv (selon le paramètre 'name' ci-dessus)
-# Il doit être constitué des deux colonnes : Titre, url
+# Il doit être constitué des deux colonnes :
+Titre; url
 
 ```
 
@@ -552,7 +553,9 @@ _**stockage**_ = 2
 ```
 
 Le fichier csv doit se nommer filesFilms_MonCompte.csv (selon le paramètre 'name' ci-dessus)<br>
-Il doit être constitué des deux colonnes : Titre, url
+Il doit être constitué des deux colonnes :<br>
+Titre; url
+
 
 _**modeTMDB**_ = 0
 ```
