@@ -27,7 +27,7 @@ Le fichier PasteBin doit contenir une ligne d’entête avec la liste des champs
 Et vous remplissez ensuite le fichier selon ces champs.
 
 
-Vos fichiers sont stockés sur **UptoBox**, utilisez directement cet outil pour générer le PasteBin :
+Si vos fichiers sont stockés sur **UptoBox**, utilisez directement cet outil pour générer le PasteBin :
 
 => Pour l'outil Up2Paste (**U2P**), [VOIR ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
 
@@ -102,20 +102,20 @@ Pour l'outil Up2Paste (**U2P**), [VOIR ICI](https://github.com/Kodi-vStream/veno
 ### CHAMPS
 
 Voici la liste des champs disponibles : 
--    CAT      # (optionnel) - Catégorie 'film', 'serie' (Film par défaut)
+-    CAT      # (optionnel) - Catégorie 'film', 'serie' ou 'anime' (Film par défaut)
 -    TMDB     # (optionnel) - Id TMDB
 -    TITLE    # Titre du film / série
 -    SAISON   # Saison pour les séries OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
--    GROUPES  # (optionnel) - Groupes tel que "NETFLIX", "DISNEY", "Films enfants", "Mes films préférés"...
--    YEAR     # (optionnel) - Année
+-    GROUPES  # (optionnel) - Groupes tel que "NETFLIX", "DISNEY", "4K", "Films enfants", "Mes films préférés"...
+-    YEAR     # (optionnel) - Année de la vidéo
 -    RES      # (optionnel) - Résolution (1080p, 4K, SD, 720, ...)
--    GENRES   # (optionnel) - Liste des genres
+-    GENRES   # (optionnel) - Liste des genres (aventure, action, etc.)
 -    URLS     # Liste des liens, avec épisodes pour les séries
 
 
 #### _CAT_
 
-Si cette colonne n'est pas précisée, le contenu est considéré comme des films.<br>
+Si cette colonne n'est pas précisée, le contenu du pasteBin sera considéré comme des films.<br>
 Pour déclarer des séries, utiliser ce champ avec la valeur 'serie'.<br>
 Pour déclarer des jap-animes, utiliser ce champ avec la valeur 'anime'.
 
@@ -124,7 +124,7 @@ Pour déclarer des jap-animes, utiliser ce champ avec la valeur 'anime'.
 Champ optionnel.
 
 
-C'est la réference du film/série sur le site http://themoviedb.com<br>
+C'est la référence du film/série/anime sur le site http://themoviedb.com<br>
 Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream : Poster, synopsis, bande annonce, acteurs, films similaires, etc. (dans la fenêtre Information du film).
 
 Si cet identifiant n'est pas précisé, vStream fera tout de même une recherche à partir du nom du film (et de l'année si elle est précisée).
@@ -175,7 +175,7 @@ film; Le Maître du jeu; 'azerty123'
 film; De chair et d'os; ['dcetdo23', 'dcesfdsd24']
 ```
 
-Pour éviter que vos fichiers soient retrouver par des recherches sur le site PasteBin, vous pouvez mettre des espaces dans cette URL : 
+Pour éviter que vos fichiers soient retrouvés par des recherches sur le site PasteBin, vous pouvez mettre des espaces dans cette URL : 
 ```
 URLS=htt ps://up to box.c om/
 ```
@@ -203,25 +203,27 @@ Pas de règles de nommages en particulier, voici des exemples :<br>
 => Les films seront regroupés par résolution dans une section "Films(Résolutions)"
 
 _L'outil UpToPaste (**U2P) retrouve automatiquement cette valeur en débridant le lien.<br>
-(Plusieurs passes sont nécessaires car le débridage est réalisé par bloc)_
+(Plusieurs passes sont nécessaires car le débridage est réalisé par morceaux)_
 
-Avec deux liens de résolutions différentes, vous pouvez préciser les deux :
+Avec plusieurs liens, vous devez préciser toutes les résolutions dans l'ordre des vidéos,<br>
+laissez vide si vous ne connaissez pas certaines résolutions :
 
 ```
 CAT; TITLE; RES; URLS=https://uptobox.com/
-film; De chair et d'os; ['1080p', '4K'], ['dcetdo23', 'dcesfdsd24']
+film; De chair et d'os; ['4K', '', '1080'], ['dcetdo23', 'dcesdf55ds', 'dcesfdsd24']
 ```
-
-<u>**REMARQUE**</u> : Les deux liens seront proposés dans chacun des dossiers.
 
 
 #### _SAISON_ de séries
 
-Pour une série (et animes), c'est le numéro de saison.<br>
-Ces formats sont acceptés :
+Pour les séries et animes, c'est le numéro de saison.<br>
+Pas de règles de nommages, tous les formats sont acceptés :
 * 'S02'
 * '02'
 * 2
+* Episodes spécials
+* Partie 01
+
 
 Pour les épisodes, ces formats sont acceptés :
 * 'S02E05'
@@ -270,7 +272,7 @@ Par exemple :
 ```
 CAT;TMDB;TITLE;YEAR;GENRES;URLS
 film;311324;La Grande muraille;2016;['Action', 'Aventure', 'Fantastique'];https://uptobox.com/9ehpwahrukzb
-film;293167;Kong : Skull Island;2017;['Action', 'Aventure', 'Fantastique'];https://uptobox.com/tk29o00mjsbo
+film;293167;Kong : Skull Island;2017;['Aventure', 'Fantastique'];https://uptobox.com/tk29o00mjsbo
 ```
 
 
@@ -280,7 +282,7 @@ L'utilisation des identifiants de genre de TMDB est supportée, ce qui donne pou
 ```
 CAT;TMDB;TITLE;YEAR;GENRES;URLS
 film;311324;La Grande muraille;2016;[28, 12, 14];https://uptobox.com/9ehpwahrukzb
-film;293167;Kong : Skull Island;2017;[28, 12, 14];https://uptobox.com/tk29o00mjsbo
+film;293167;Kong : Skull Island;2017;[12, 14];https://uptobox.com/tk29o00mjsbo
 ```
 
 
@@ -312,7 +314,7 @@ film;301528;Toy Story 4;"Films enfants";'https://uptobox.com/ay6sdsuroao7'
 film;457943;Massacre au Pensionnat;;'https://uptobox.com/ph822vx1awyr'
 ```
 
-(Noter que le dernier n'est pas dans le groupe, le champ est resté vide)
+_(Noter que le dernier film n'est pas dans le groupe, le champ est resté vide)_
 
 
 Un film peut appartenir à plusieurs groupes, il faut alors utiliser des crochets.<br>
@@ -346,14 +348,15 @@ film;150540;Vice-versa;['Films enfants:PIXAR', 'Films enfants:DISNEY'];'https://
 ```
 
 Ici, vous aurez un dossiers "Films enfants" qui contient les deux dossiers PIXAR et DISNEY.<br>
-Dans le dossier DISNEY, il y aura le film "Monstres Academy". Dans le dossier "PIXAR", vous retrouverez les films "Monstres Academy" et "Vice-versa".
+Dans le dossier DISNEY, il y aura le film "Monstres Academy".<br>
+Dans le dossier "PIXAR", vous retrouverez les films "Monstres Academy" et "Vice-versa".
 
 Il est possible de donner un alias au groupe "Films enfants", pour ne pas avoir à le répéter.<br>
 Par exemple, pour lui attribuer la lettre K (comme Kids), on définie cet alias dans l'entête.
 
 
 ```
-CAT;TMDB;TITLE;SAISON;GROUPES={"K":"Films enfants","D":"Diffuseur"};URLS=https://uptobox.com/
+CAT;TMDB;TITLE;SAISON;GROUPES={"K":"Films enfants","D":"Diffuseur"};URLS=ht tps://upto box.com/
 film;62211;Monstres Academy;Monstres & Cie;'K:DISNEY';'33q38ha42atu'
 film;150540;Vice-versa;;['K:PIXAR', 'K:DISNEY'];'s422zpq3wu2a'
 serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc3ylw", 2: "o696srice7d6", 3: "5yxalpd5ajhw"}
@@ -380,7 +383,7 @@ L'outil Up2Paste (**U2P**), permet de créer automatiquement un fichier au bon f
 ### PRINCIPE
 
 A partir d'un compte Uptobox ou d'un fichier csv, l'outil produit un fichier texte.<br>
-Copier/coller le contenu du fichier dans un nouveau PasteBin.
+Coller le contenu de ce fichier dans un PasteBin.
 
 Avec un compte pasteBin, vous pouvez mettre à jour un pasteBin existant.<br>
 Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.<br>
@@ -389,7 +392,7 @@ Et de devoir partager le nouvel  identifiant.
 
 Selon le contenu à récupérer (compte ou fichier csv, films ou séries), <br>
 il est nécessaire de préparer la configuration dans le fichier <br>
-`Build\config\makePastebin.cfg`
+`\config\makePastebin.cfg`
 
 
 #### EXPORT DE SÉRIES UPTOBOX
@@ -424,7 +427,6 @@ _**L'import csv n'est possible que pour les films !**_
 ```
 [Config]
 name = mesFilms
-keyUpto = MonTokenUptoBox # RENSEIGNER ICI VOTRE TOKEN UPTOBOX
 
 [Extract]
 film = 1
@@ -439,7 +441,7 @@ modeTMDB = 2
 
 # Le fichier csv doit se nommer filesFilms_mesFilms.csv (selon le paramètre 'name' ci-dessus)
 # Il doit être constitué des deux colonnes :
-Titre; url
+# Titre; url
 
 ```
 
@@ -465,12 +467,13 @@ Lancement :<br>
 Téléchargeable ici pour Windows : 
 
 Vous devez le décompresser dans un chemin court qui ne comporte ni d'espace ni d'accent.<br>
-Programme : "main.exe" qui se trouve dans le dossier \build\
+Lancement depuis ce programme qui se trouve à la racine : <br>
+U2P.exe
 
 
 ## PARAMETRES AVANCÉS
 
-Avant de lancer le programme, vous devez modifier le fichier **\Build\config\makePastebin.cfg**.
+Avant de lancer le programme, vous devez modifier le fichier **\config\makePastebin.cfg**.
 
 Ci-dessous l'ensemble des paramètres ajustable du fichier.
  
@@ -482,12 +485,10 @@ _**name**_ = MonCompte
 # Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
 ```
 
-
 _**keyMovieDB**_ = XXXX
 ```
 #Key TMDB api, afin de produire les informations Genres, Saga, Année, classement par réalisateur, classement par diffuseur (Netflix, Amazon, Canal+, AppleTV+, etc.)
 ```
-
 
 _**keyUpto**_ = YYYY
 ```
@@ -500,6 +501,7 @@ _**lang**_ = fr
 # Langue de recherche sur TMDB
 ```
 
+
 _**certification**_ = 16
 
 Définie l'age minimum (inclue) pour qu'un film soit extrait.
@@ -509,8 +511,6 @@ Les films qui dépassent cette limite sont regroupés dans le fichier _**censure
 
 Les lignes en haut du PasteBin apparaissent en premier, il est conseillé de les ajouter à la fin.
 
-<br>
-<br>
 
 _**linkFolderFilm**_ = https://uptobox.com/user_public?hash=………
 ```
@@ -524,11 +524,13 @@ Séries : le fichier doit s'appeler : listeFolder_MonCompte.txt<br>
 Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt<br>
 (le suffixe 'MonCompte' dépend du paramètre 'name' défini ci-dessus)
 
-Le fichier doit être constitué ainsi : 
+Le fichier doit être constitué ainsi, sans entête : <br>
+titre;url
+
 ```
-VICTOR LESSARD,https://uptobox.com/user_public?hash=………...
-AU NOM DU PERE ET DU FILS (1993),https://uptobox.com/user_public?hash=………….
-LÉO,https://uptobox.com/user_public?hash=..........
+VICTOR LESSARD;https://uptobox.com/user_public?hash=………...
+AU NOM DU PERE ET DU FILS (1993);https://uptobox.com/user_public?hash=………….
+LÉO;https://uptobox.com/user_public?hash=..........
 ```
 
 
