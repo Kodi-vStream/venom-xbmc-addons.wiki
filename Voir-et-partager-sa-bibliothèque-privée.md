@@ -7,7 +7,7 @@
 Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
 - un hebergeur (UptoBox, 1fichier, Uploaded, etc.)
 - un débrideur (AllDebrid, debrid-file.com, etc.)
-- en FTP
+- en FTP, sur un site http
 - etc.
 
 => Et vous voulez partager cette bibliothèque !
@@ -103,14 +103,14 @@ Pour l'outil Up2Paste (**U2P**), [VOIR ICI](https://github.com/Kodi-vStream/veno
 
 Voici la liste des champs disponibles : 
 -    CAT      # (optionnel) - Catégorie 'film', 'serie' ou 'anime' (Film par défaut)
--    TMDB     # (optionnel) - Id TMDB
--    TITLE    # Titre du film / série
+-    TMDB     # (optionnel) - Identifiant du média sur le site TheMovieDB
+-    TITLE    # Titre de la vidéo
 -    SAISON   # Saison pour les séries OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
 -    GROUPES  # (optionnel) - Groupes tel que "NETFLIX", "DISNEY", "4K", "Films enfants", "Mes films préférés"...
 -    YEAR     # (optionnel) - Année de la vidéo
 -    RES      # (optionnel) - Résolution (1080p, 4K, SD, 720, ...)
 -    GENRES   # (optionnel) - Liste des genres (aventure, action, etc.)
--    URLS     # Liste des liens, avec épisodes pour les séries
+-    URLS     # Liste des liens de la vidéo, avec épisodes pour les séries
 
 
 #### _CAT_
@@ -118,11 +118,11 @@ Voici la liste des champs disponibles :
 Si cette colonne n'est pas précisée, le contenu du pasteBin sera considéré comme des films.<br>
 Pour déclarer des séries, utiliser ce champ avec la valeur 'serie'.<br>
 Pour déclarer des jap-animes, utiliser ce champ avec la valeur 'anime'.
+Pour déclarer des films, la valeur est 'film'.
 
 
 #### _TMDB_
 Champ optionnel.
-
 
 C'est la référence du film/série/anime sur le site http://themoviedb.com<br>
 Ce code sera utilisé pour retrouver les informations (Metadonnées) par vStream : Poster, synopsis, bande annonce, acteurs, films similaires, etc. (dans la fenêtre Information du film).
@@ -171,11 +171,11 @@ film; De chair et d'os;['https://uptobox.com/dcetdo23', 'https://uptobox.com/dce
 Vous pouvez également l'écrire :
 ```
 CAT; TITLE; URLS=https://uptobox.com/
-film; Le Maître du jeu; 'azerty123'
-film; De chair et d'os; ['dcetdo23', 'dcesfdsd24']
+film; Le Maître du jeu; 'azer123ty'
+film; De chair et d'os; ['dcet23do', 'dcesfd24sd']
 ```
 
-Pour éviter que vos fichiers soient retrouvés par des recherches sur le site PasteBin, vous pouvez mettre des espaces dans cette URL : 
+Pour éviter que vos fichiers soient retrouvés lors de recherches sur le site PasteBin, vous pouvez mettre des espaces dans cette URL : 
 ```
 URLS=htt ps://up to box.c om/
 ```
@@ -189,7 +189,7 @@ Cela permet le classement des vidéos par années.<br>
 D'avoir un trie des dossiers par date.<br>
 Et sert également à obtenir de meilleures résultats pour les métadonnées (si vous n'avez pas préciser l'ID TMDB).
 
-=> Cela permet à vStream de proposer une section "Films(Années)"
+=> Cela permet à vStream de proposer une section "Films (Par années)"
 
 
 #### _RES_
@@ -200,10 +200,10 @@ Il permet de préciser la résolution de la vidéo.<br>
 Pas de règles de nommages en particulier, voici des exemples :<br>
 1080p, 4K, SD, 720, HD
 
-=> Les films seront regroupés par résolution dans une section "Films(Résolutions)"
+=> Les films seront regroupés par résolution dans une section "Films (Par résolutions)"
 
-_L'outil UpToPaste (**U2P) retrouve automatiquement cette valeur en débridant le lien.<br>
-(Plusieurs passes sont nécessaires car le débridage est réalisé par morceaux)_
+_L'outil UpToPaste (**U2P) retrouve automatiquement cette valeur en accédant directement à la vidéo.<br>
+(Plusieurs passes sont nécessaires car cette fonctionnalité est réalisée par blocs)_
 
 Avec plusieurs liens, vous devez préciser toutes les résolutions dans l'ordre des vidéos,<br>
 laissez vide si vous ne connaissez pas certaines résolutions :
@@ -231,11 +231,13 @@ Pour les épisodes, ces formats sont acceptés :
 * '05'
 * 5
 
-
+Exemple :
 ```
 CAT;TITLE;SAISON;URLS
 serie;Dr House;S01;{'S01E01': 'https://uptobox.com/mqymtitn', 'E02': 'https://uptobox.com/xt41p4dxs', '03': 'https://uptobox.com/7cfereuyf', 4: 'https://uptobox.com/nap3q9dyd'}
 ```
+
+Ce format permet d'avoir une seule ligne par saison.
 
 => Permet à vStream de regrouper les séries par saisons.
 
@@ -276,7 +278,7 @@ film;293167;Kong : Skull Island;2017;['Aventure', 'Fantastique'];https://uptobox
 ```
 
 
-L'utilisation des identifiants de genre de TMDB est supportée, ce qui donne pour l'exemple précedent : <br>
+L'utilisation des identifiants de genre de TMDB est supportée, ce qui donne pour l'exemple précédent : <br>
 ['Action', 'Aventure', 'Science-Fiction'] => [28, 12, 14]
 
 ```
@@ -299,10 +301,10 @@ Les films seront regroupés selon le nom des groupes.
 Un titre de groupe ne doit pas contenir le caractère ':'.
 
 
-=> Cela permet à vStream de proposer une section "Films(Dossiers)"
+=> Cela permet à vStream de proposer une section "Films(Listes)"
 
 
-Exemple avec le groupes "Films enfants" : 
+Exemple avec le groupe "Films enfants" : 
 
 
 ```
@@ -325,7 +327,7 @@ CAT;TMDB;TITLE;GROUPES;URLS
 film;301528;Toy Story 4;['Films enfants', 'DISNEY', 'PIXAR'];'https://uptobox.com/ay6sdsuroao7'
 ```
 
-=> vStream proposera le même film dans trois dossiers différents.
+=> vStream proposera le même film dans trois listes différentes.
 
 
 **Deuxième niveau**
@@ -347,7 +349,7 @@ film;62211;Monstres Academy;'Films enfants:PIXAR';'https://uptobox.com/33q38ha42
 film;150540;Vice-versa;['Films enfants:PIXAR', 'Films enfants:DISNEY'];'https://uptobox.com/s422zpq3wu2a'
 ```
 
-Ici, vous aurez un dossiers "Films enfants" qui contient les deux dossiers PIXAR et DISNEY.<br>
+Ici, cela donnera un dossier "Films enfants" qui contient les deux dossiers PIXAR et DISNEY.<br>
 Dans le dossier DISNEY, il y aura le film "Monstres Academy".<br>
 Dans le dossier "PIXAR", vous retrouverez les films "Monstres Academy" et "Vice-versa".
 
@@ -362,14 +364,16 @@ film;150540;Vice-versa;;['K:PIXAR', 'K:DISNEY'];'s422zpq3wu2a'
 serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc3ylw", 2: "o696srice7d6", 3: "5yxalpd5ajhw"}
 ```
 
-Pour accéder à la série "13 Reasons Why", il faudra passer par le dossier "Diffuseur", puis par le dossier "NETFLIX".
-Ou directement dans un dossier "Séries préférées".
+Dans cet exemple, pour accéder à la série "13 Reasons Why", il faudra passer par le dossier "Diffuseur", puis par le dossier "NETFLIX".
+Ou directement dans le dossier "Séries préférées".
 
 
-_L'outil UpToPaste (**U2P) produit automatiquement ces regroupements grâce aux informations TMDB :<br>_
+_L'outil UpToPaste (**U2P) produit automatiquement ces deux regroupements grâce aux informations TMDB :<br>_
 - Réalisateurs
 - Diffuseurs (NETFLIX, Canal+, OCS, AppleTV+, Disney+, ...)
 
+=><u>Les alias de groupe "R" et "D" sont réservés dans ce sens : </u>
+GROUPES={"R":"Réalisateurs","D":"Diffuseurs"}
 
 
 ## OUTIL
