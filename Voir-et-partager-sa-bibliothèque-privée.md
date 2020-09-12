@@ -469,11 +469,15 @@ Lancement :<br>
 
 ### Installation Windows
 
-Téléchargeable ici pour Windows : 
-
+Téléchargeable ici pour Windows : https://github.com/Kodi-vStream/venom-xbmc-addons/files/5212571/windows.zip
 Vous devez le décompresser dans un chemin court qui ne comporte ni d'espace ni d'accent.<br>
-Lancement depuis ce programme qui se trouve à la racine : <br>
-U2P.exe
+
+Vous devez également installer manuellement le fichier ffprobe.exe dans le dossier \build\
+Pour cela, télécharger la version ffmpeg qui correspond à votre système d'exploitation ici : https://www.videohelp.com/software/ffmpeg
+Le fichier ffprobe.exe se trouve dans le dossier \bin du zip.
+
+
+Lancement depuis ce programme : U2P.exe
 
 
 ## PARAMETRES AVANCÉS
