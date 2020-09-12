@@ -237,7 +237,7 @@ CAT;TITLE;SAISON;URLS
 serie;Dr House;S01;{'S01E01': 'https://uptobox.com/mqymtitn', 'E02': 'https://uptobox.com/xt41p4dxs', '03': 'https://uptobox.com/7cfereuyf', 4: 'https://uptobox.com/nap3q9dyd'}
 ```
 
-Ce format permet d'avoir une seule ligne par saison.
+Ce format permet de déclarer une seule ligne par saison.
 
 => Permet à vStream de regrouper les séries par saisons.
 
@@ -379,8 +379,8 @@ GROUPES={"R":"Réalisateurs","D":"Diffuseurs"}
 ## OUTIL
 
 L'outil Up2Paste (**U2P**), permet de créer automatiquement un fichier au bon format, à partir des sources :
-- Dossier UPTOBOX publique
 - Compte UPTOBOX privé
+- Dossier UPTOBOX publique
 - fichier CSV
 
 
@@ -403,9 +403,12 @@ il est nécessaire de préparer la configuration dans le fichier <br>
 Exemple minimum pour une extraction de séries depuis un compte UptoBox :
 
 ```
-[Config]
+[keys]
 keyUpto = MonTokenUptoBox # RENSEIGNER ICI VOTRE TOKEN UPTOBOX
 keyMovieDB = votreCleTMDB  # VOTRE CLEF TMDB si vous en avez une
+
+[RepDistant]
+serie = SERIES # Le nom de votre dossier Uptobox qui contient vos séries
 
 [Extract]
 film = 0
@@ -415,7 +418,7 @@ anime = 0
 stockage = 2
 #1=repertoire publique UptoBox, 2=compte privé UptoBox, 3=fichier csv
 
-modeTMDB = 2
+modeTMDB = 2 # Si vous avez renseigné une clé TMDB
 #0=mode manuel, 1= semi-automatique, 2 automatique
 
 ```
@@ -432,6 +435,9 @@ _**L'import csv n'est possible que pour les films !**_
 [Config]
 name = mesFilms
 
+[keys]
+keyMovieDB = votreCleTMDB  # CLEF TMDB si vous en avez une
+
 [Extract]
 film = 1
 serie = 0
@@ -443,7 +449,7 @@ stockage = 3
 modeTMDB = 2
 #0=mode manuel, 1= semi-automatique, 2 automatique
 
-# Le fichier csv doit se nommer filesFilms_mesFilms.csv (selon le paramètre 'name' ci-dessus)
+# Le fichier csv doit se nommer filesFilms_mesFilms.csv (selon le paramètre '[config] - name' ci-dessus)
 # Il doit être constitué des deux colonnes :
 # Titre; url
 
@@ -489,20 +495,25 @@ _**name**_ = MonCompte
 # Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
 ```
 
+_**[keys]**_<br>
+
 _**keyMovieDB**_ = XXXX
 ```
 #Key TMDB api, afin de produire les informations Genres, Saga, Année, classement par réalisateur, classement par diffuseur (Netflix, Amazon, Canal+, AppleTV+, etc.)
+Cette clef est utilisée quelque soir le mode de stockage (1, 2 ou 3)
 ```
 
 _**keyUpto**_ = YYYY
 ```
-# token de votre Compte Uptobox si vos fichiers sont stockés sur un compte Uptobox.
-# Pour préciser ce mode de stockage, vous dever positionner le parametre "stockage = 2" dans la section [extract] de ce fichier
+# token de votre Compte Uptobox.
+# Cette clef est obligatoire si vos fichiers sont stockés sur un compte Uptobox (mode de "stockage = 2" dans la section [extract] de ce fichier).
+# Elle est utilisée également avec les autres modes de stockage (2 ou 3) pour retrouver la résolution des films.
+# (Elle est optionnelle dans ce cas).
 ```
 
 _**lang**_ = fr
 ```
-# Langue de recherche sur TMDB
+# Langue de recherche pour les informations sur TMDB
 ```
 
 
@@ -513,20 +524,20 @@ Les films qui dépassent cette limite sont regroupés dans le fichier _**censure
 
 **Vous prenez la responsabilité de recopier les lignes de ce fichier dans votre PasteBin.**
 
-Les lignes en haut du PasteBin apparaissent en premier, il est conseillé de les ajouter à la fin.
+Les lignes en haut d'un PasteBin apparaissent en premier, il est conseillé de les ajouter à la fin.
 
 
 _**linkFolderFilm**_ = https://uptobox.com/user_public?hash=………
 ```
 # L'URL du dossier publique qui contient les FILMS à extraire.
 # Uniquement pour les films. Pour les séries, voir ci-dessous pour l'utilisation d'un fichier.
-# Pour préciser ce mode de stockage, vous devez positionner le paramètre "stockage = 1" dans la section [extract] de ce fichier
+# Pour utiliser ce mode de stockage, vous devez positionner le paramètre "stockage = 1" dans la section [extract] de ce fichier
 ```
 
 Vous pouvez également laisser ce paramètre vide et fournir un fichier qui contient une liste de dossiers publiques.<br>
-Séries : le fichier doit s'appeler : listeFolder_MonCompte.txt<br>
+Séries : le fichier doit s'appeler : listeFolderFichiers_MonCompte.txt<br>
 Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt<br>
-(le suffixe 'MonCompte' dépend du paramètre 'name' défini ci-dessus)
+(le suffixe 'MonCompte' dépend du paramètre 'name' défini dans la section [Config])
 
 Le fichier doit être constitué ainsi, sans entête : <br>
 titre;url
@@ -544,7 +555,7 @@ _**serie**_ = 1<br>
 _**anime**_ = 0
 
 ```
-# Pour activer le type de contenu à extraire (1 pour extraire, sinon 0)
+# Pour activer le type de contenu à extraire (1 pour extraire, 0 sinon)
 ```
 Même s'il est conseillé de générer un fichier par type de vidéos pour une meilleur gestion (mise à jour par exemple),<br>
 vous pouvez activer plusieurs contenus qui se retrouveront dans la même extraction.
@@ -554,11 +565,11 @@ _**stockage**_ = 2
 ```
 # Pour préciser le mode de stockage de vos vidéos à extraire
 # 1 = répertoire publique Uptobox
-# 2 = compte uptobox (voir le paramètre [RepDistant] pour nommer le répertoire qui contient les vidéos à extraire)
+# 2 = compte uptobox (voir le paramètre [RepDistant] pour déclarer les répertoires qui contiennent les vidéos à extraire)
 # 3 = fichier csv  (uniquement pour des films)
 ```
 
-Le fichier csv doit se nommer filesFilms_MonCompte.csv (selon le paramètre 'name' ci-dessus)<br>
+Le fichier csv doit se nommer filesFilms_MonCompte.csv (selon le paramètre 'name' de la section [Config])<br>
 Il doit être constitué des deux colonnes :<br>
 Titre; url
 
@@ -570,6 +581,9 @@ _**modeTMDB**_ = 0
 # 1 => mode semi-automatique, prend le premier résultat trouvé si moins de 3 résultats, sinon propose une liste de sélection.
 # 2 => mode automatique : prend le premier résultat trouvé.
 ```
+
+_**Retrouver dans le fichier "resultMap.csv", les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom de la vidéo.**_
+
 
 _**[Fournisseur]**_<br>
 _**url**_ = https://uptobox.com/
@@ -586,15 +600,6 @@ _**anime**_ = ANIMES<br>
 
 Avec le mode stockage=2, le nom des répertoires sur le compte uptobox.
 
-_**[RempSerie]**_<br>
-^got\. = Game Of Throne<br>
-^gxoxt\. = Game Of Thrones<br>
-^tgp = The Good Place
-
-Permet de définir des règles de renommage automatique des séries
-Recherche par [expression régulière](https://www.lucaswillems.com/fr/articles/25/tutoriel-pour-maitriser-les-expressions-regulieres)
-
-_**Retrouver dans le fichier "resultMap.csv", les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom de la vidéo.**_
 
 _**[Logger]**_<br>
 _**niveau**_ = info
@@ -605,18 +610,17 @@ Niveau d'information dans les log.
 Retrouver dans le fichier "activity.log", les log de niveau "error"
 
 
-#### FICHIERS CREES
+#### FICHIERS CRÉES
 Avec le paramètre "name = test", les fichiers générés seront : <br>
 
-Dans le dossier `\extractPastebin\` : 
 
-- extract_test.txt => Fichier au format pastebin pour les films
-- extractSerie_test.txt => Fichier au format pastebin pour les séries
-- mediaVstream_test.bd => historique des recherches TMDB, évite de rechercher de nouveau lors des prochaines extractions
+- \extractPastebin\extractFilm_test.txt => Fichier au format pastebin pour les films
+- \extractPastebin\extractSerie_test.txt => Fichier au format pastebin pour les séries
+- \extractPastebin\extractAnime_test.txt => Fichier au format pastebin pour les séries
+- \bd\mediaVstream_test.bd => historique des recherches TMDB, évite de rechercher de nouveau lors des prochaines extractions
 - errorFilm.txt => liste des films sans resultat de recherche TMDB
-- errorSerie.txt => liste des séries sans resultat de recherche TMDB, ou répertoire publique vide
-- resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média (film ou série)
-
+- errorSerie.txt => liste des séries sans resultat de recherche TMDB
+- resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média
 
 
 # RAPPEL
