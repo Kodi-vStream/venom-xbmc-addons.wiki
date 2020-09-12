@@ -1,9 +1,4 @@
 
-**EN COURS DE CONSTRUCTION**
-
-**EN COURS DE CONSTRUCTION**
-
-
 Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
 - un hebergeur (UptoBox, 1fichier, Uploaded, etc.)
 - un débrideur (AllDebrid, debrid-file.com, etc.)
@@ -617,7 +612,7 @@ Avec le paramètre "name = test", les fichiers générés seront : <br>
 - \extractPastebin\extractFilm_test.txt => Fichier au format pastebin pour les films
 - \extractPastebin\extractSerie_test.txt => Fichier au format pastebin pour les séries
 - \extractPastebin\extractAnime_test.txt => Fichier au format pastebin pour les séries
-- \bd\mediaVstream_test.bd => historique des recherches TMDB, évite de rechercher de nouveau lors des prochaines extractions
+- \bd\mediaVstream_test.bd => historique des recherches TMDB utilisé lors des extractions suivantes
 - errorFilm.txt => liste des films sans resultat de recherche TMDB
 - errorSerie.txt => liste des séries sans resultat de recherche TMDB
 - resultMap.csv => les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom du média
