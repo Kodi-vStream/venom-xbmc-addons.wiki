@@ -491,7 +491,7 @@ _**[Config]**_<br>
 _**name**_ = MonCompte
 ```
 Nom du fichier de sortie
-Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
+Avec name = MonCompte, le fichier sera nommé 'extractFilm_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
 ```
 
 _**lang**_ = fr
