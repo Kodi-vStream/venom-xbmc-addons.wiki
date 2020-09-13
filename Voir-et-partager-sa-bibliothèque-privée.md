@@ -469,12 +469,12 @@ Lancement :<br>
 
 ### Installation Windows
 
-Téléchargeable ici pour Windows : https://github.com/Kodi-vStream/venom-xbmc-addons/files/5212571/windows.zip
+Téléchargeable ici pour Windows : [Up2Paste](https://github.com/Kodi-vStream/venom-xbmc-addons/files/5212571/windows.zip) <br>
 Vous devez le décompresser dans un chemin court qui ne comporte ni d'espace ni d'accent.<br>
 
-Vous devez également installer manuellement le fichier ffprobe.exe dans le dossier \build\
-Pour cela, télécharger la version ffmpeg qui correspond à votre système d'exploitation ici : https://www.videohelp.com/software/ffmpeg
-Le fichier ffprobe.exe se trouve dans le dossier \bin du zip.
+Vous devez également installer manuellement le fichier `ffprobe.exe` dans le dossier \build\ <br>
+Pour cela, télécharger la version ffmpeg qui correspond à votre système d'exploitation ici : [FFMPEG](https://www.videohelp.com/software/ffmpeg)<br>
+Le fichier `ffprobe.exe` se trouve dans le dossier `\bin` du zip.
 
 
 Lancement depuis ce programme : U2P.exe
@@ -490,35 +490,21 @@ _**[Config]**_<br>
 
 _**name**_ = MonCompte
 ```
-# Nom du fichier de sortie
-# Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
-```
-
-_**[keys]**_<br>
-
-_**keyMovieDB**_ = XXXX
-```
-#Key TMDB api, afin de produire les informations Genres, Saga, Année, classement par réalisateur, classement par diffuseur (Netflix, Amazon, Canal+, AppleTV+, etc.)
-Cette clef est utilisée quelque soir le mode de stockage (1, 2 ou 3)
-```
-
-_**keyUpto**_ = YYYY
-```
-# token de votre Compte Uptobox.
-# Cette clef est obligatoire si vos fichiers sont stockés sur un compte Uptobox (mode de "stockage = 2" dans la section [extract] de ce fichier).
-# Elle est utilisée également avec les autres modes de stockage (2 ou 3) pour retrouver la résolution des films.
-# (Elle est optionnelle dans ce cas).
+Nom du fichier de sortie
+Avec name = MonCompte, le fichier sera nommé 'extract_MonCompte.txt' pour les films et 'extractSerie_MonCompte.txt' pour les séries.
 ```
 
 _**lang**_ = fr
 ```
-# Langue de recherche pour les informations sur TMDB
+Langue de recherche pour les informations sur TMDB
 ```
-
 
 _**certification**_ = 16
 
+```
 Définie l'age minimum (inclue) pour qu'un film soit extrait.
+```
+
 Les films qui dépassent cette limite sont regroupés dans le fichier _**censure.txt**_
 
 **Vous prenez la responsabilité de recopier les lignes de ce fichier dans votre PasteBin.**
@@ -526,27 +512,36 @@ Les films qui dépassent cette limite sont regroupés dans le fichier _**censure
 Les lignes en haut d'un PasteBin apparaissent en premier, il est conseillé de les ajouter à la fin.
 
 
-_**linkFolderFilm**_ = https://uptobox.com/user_public?hash=………
-```
-# L'URL du dossier publique qui contient les FILMS à extraire.
-# Uniquement pour les films. Pour les séries, voir ci-dessous pour l'utilisation d'un fichier.
-# Pour utiliser ce mode de stockage, vous devez positionner le paramètre "stockage = 1" dans la section [extract] de ce fichier
-```
-
-Vous pouvez également laisser ce paramètre vide et fournir un fichier qui contient une liste de dossiers publiques.<br>
-Séries : le fichier doit s'appeler : listeFolderFichiers_MonCompte.txt<br>
-Films : le fichier doit s'appeler : listeFolderFilms_MonCompte.txt<br>
-(le suffixe 'MonCompte' dépend du paramètre 'name' défini dans la section [Config])
-
-Le fichier doit être constitué ainsi, sans entête : <br>
-titre;url
+_**nbFormat**_ = 50
 
 ```
-VICTOR LESSARD;https://uptobox.com/user_public?hash=………...
-AU NOM DU PERE ET DU FILS (1993);https://uptobox.com/user_public?hash=………….
-LÉO;https://uptobox.com/user_public?hash=..........
+Si vous avez déclaré votre token Uptobox, l'outil peut chercher à identifier la résolution des films pour vous les proposer selon un classement.<br>
+Cette recherche ne se fait pas pour l'ensemble des fichiers analysés mais par bloc.<br>
+Ce paramètre défini le nombre de fichiers à analyser par bloc.<br>
 ```
 
+**La limite est 100.**
+
+Si vous avez plus de fichiers que cette limite, vous devrez lancer plusieurs fois l'outil.
+La valeur 0 permet de désactiver la fonctionnalité.
+
+
+
+_**[keys]**_<br>
+
+_**keyMovieDB**_ = XXXX
+```
+Key TMDB api, afin de produire les informations Genres, Saga, Année, classement par réalisateur, classement par diffuseur (Netflix, Amazon, Canal+, AppleTV+, etc.)
+Cette clef est utilisée quelque soir le mode de stockage (1, 2 ou 3)
+```
+
+_**keyUpto**_ = YYYY
+```
+token de votre Compte Uptobox.
+```
+Cette clef est obligatoire si vos fichiers sont stockés sur un compte Uptobox (mode de "stockage = 2" dans la section [extract] de ce fichier).
+Elle est utilisée également avec les autres modes de stockage (2 ou 3) pour retrouver la résolution des films.
+(Elle est optionnelle dans ce cas).
 
 _**[Extract]**_<br>
 _**film**_ = 1<br>
@@ -562,20 +557,51 @@ vous pouvez activer plusieurs contenus qui se retrouveront dans la même extract
 
 _**stockage**_ = 2
 ```
-# Pour préciser le mode de stockage de vos vidéos à extraire
+Pour préciser le mode de stockage de vos vidéos à extraire
 # 1 = répertoire publique Uptobox
 # 2 = compte uptobox (voir le paramètre [RepDistant] pour déclarer les répertoires qui contiennent les vidéos à extraire)
 # 3 = fichier csv  (uniquement pour des films)
 ```
 
-Le fichier csv doit se nommer filesFilms_MonCompte.csv (selon le paramètre 'name' de la section [Config])<br>
+Le fichier csv doit se nommer `filesFilms_MonCompte.csv` (selon le paramètre 'name' de la section [Config])<br>
 Il doit être constitué des deux colonnes :<br>
-Titre; url
+`titre; url`
+
+
+_**linkFolderFilm**_ = https://uptobox.com/user_public?hash=………
+```
+L'URL du dossier publique Uptobox qui contient les FILMS à extraire.
+Uniquement pour les films. Pour les séries, voir ci-dessous pour l'utilisation d'un fichier.
+Pour utiliser ce mode de stockage, vous devez positionner le paramètre "stockage = 1"
+```
+
+Vous pouvez également laisser ce paramètre vide et fournir un fichier qui contient une liste de dossiers publiques.<br>
+Séries : le fichier doit s'appeler : `listeFolderFichiers_MonCompte.txt`<br>
+Films : le fichier doit s'appeler : `listeFolderFilms_MonCompte.txt`<br>
+(le suffixe 'MonCompte' dépend du paramètre 'name' défini dans la section [Config])
+
+Le fichier doit être constitué ainsi, sans entête : <br>
+`titre;url`
+
+```
+VICTOR LESSARD;https://uptobox.com/user_public?hash=………...
+AU NOM DU PERE ET DU FILS (1993);https://uptobox.com/user_public?hash=………….
+LÉO;https://uptobox.com/user_public?hash=..........
+```
+
+_**[Fournisseur]**_<br>
+_**url**_ = https://uptobox.com/
+
+```
+Optionnel<br>
+url de base commune a tous les fichiers du pastebin<br>
+L'exemple correspond au mode stockage = 2<br>
+```
 
 
 _**modeTMDB**_ = 0
 ```
-# Mode de traitement des résultats TMDB
+Mode de traitement des résultats TMDB
 # 0 => mode manuel : une fenêtre s'ouvre pour choisir les médias si la recherche renvoie plusieurs résultats.
 # 1 => mode semi-automatique, prend le premier résultat trouvé si moins de 3 résultats, sinon propose une liste de sélection.
 # 2 => mode automatique : prend le premier résultat trouvé.
@@ -584,20 +610,23 @@ _**modeTMDB**_ = 0
 _**Retrouver dans le fichier "resultMap.csv", les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom de la vidéo.**_
 
 
-_**[Fournisseur]**_<br>
-_**url**_ = https://uptobox.com/
-
-Optionnel<br>
-url de base commune a tous les fichiers du pastebin<br>
-L'exemple correspond au mode stockage = 2<br>
-
-
 _**[RepDistant]**_<br>
 _**serie**_ = SERIES<br>
 _**film**_ = FILMS<br>
 _**anime**_ = ANIMES<br>
 
-Avec le mode stockage=2, le nom des répertoires sur le compte uptobox.
+```
+Avec le mode stockage=2, le nom des répertoires sur votre compte uptobox.
+```
+
+_**groupe**_ = REP_
+
+```
+Permet de définir le préfixe des noms de groupes de votre compte Uptobox qui doivent être conservés dans vStream.<br>
+Si par exemple vous nommer un dossier `REP_Mes films à voir` dans un votre dossier `FILMS`, un dossier `Films à voir` sera créé dans vStream.
+```
+
+Les fichiers qui se trouvent dans les autres dossiers de votre compte seront bien importés également, mais sans conservation des dossiers.
 
 
 _**[Logger]**_<br>
