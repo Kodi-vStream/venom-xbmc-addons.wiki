@@ -609,6 +609,9 @@ Mode de traitement des résultats TMDB
 
 _**Retrouver dans le fichier "resultMap.csv", les noms de fichiers dont la syntaxe n'a pas permis de retrouver le nom de la vidéo.**_
 
+Également, si les informations retrouvées ne correspondent pas au film, vous pouvez demander le rescan du film.<br>
+Pour cela, il faut sélectionner la ligne dans le fichier pastebin créé, puis la copier dans un fichier film_MonCompte.txt a l'intérieur du répertoire "correction scan". Ainsi le film sera proposé pour une sélection manuelle des informations lors du prochain scan.
+
 
 _**[RepDistant]**_<br>
 _**serie**_ = SERIES<br>
