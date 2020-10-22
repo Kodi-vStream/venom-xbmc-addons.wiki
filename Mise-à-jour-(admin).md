@@ -49,9 +49,9 @@ Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple
 
 Lancer **addons_xml_generator.py** dans un IDE et run le script (supporte python 2&3).
 
-- Vérifier que **addons.xml** (ATTENTION addons et pas addon celui de la racine du github) ait était modifier avec la bonne version.
+- Vérifier que **addons.xml** (ATTENTION "addons" qui se trouve à la racine du github, pas plugin.video.vstream/addon.xml ) a été modifié avec la bonne version.
 
-- Vérifier que **addons.xml.md5** ait était modifier.
+- Vérifier que **addons.xml.md5** ait était modifié.
 
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version** (pas de .pyo) (pas de fichiers hosters/trash et sites/trash)
 
@@ -66,4 +66,4 @@ Faire votre commit sur la branche bêta.
 
 Faite une nouvelle release et attacher le zip que vous avez mis dans repo/plugin.video.vstream
 
-La mises à jour auto fonctionnera grâce à addons.xml et les autres pourrons avoir un zip propre grâce à la release.
+La mise à jour auto fonctionnera grâce à addons.xml et les autres pourront avoir un zip propre grâce à la release.
