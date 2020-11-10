@@ -379,6 +379,9 @@ L'outil Up2Paste (**U2P**), permet de créer automatiquement un fichier au bon f
 - fichier CSV
 
 
+L'outil est disponible ici : https://github.com/Up2Paste/Windows
+
+
 ### PRINCIPE
 
 A partir d'un compte Uptobox ou d'un fichier csv, l'outil produit un fichier texte.<br>
