@@ -31,12 +31,16 @@ Cet outil permet également d'importer depuis un simple fichier `csv` constitué
 
 
 Dans vStream, rendez vous ensuite sur la source **PasteBin**.<br>
-Un menu propose : "Ajouter un lien PasteBin".<br>
+Un menu propose : 
+"Ajouter un dossier PasteBin".<br>
+Saisissez un nom pour vous rappeler l'utilisation de ce groupe, par exemple : "Films".<br>
+Cela permet de facilement l'identifier lorsque vous aurez créé plusieurs dossiers.
+
+Entrer dans le dossier que vous venez de créer.
+Utiliser l'action "Ajouter un lien PasteBin".<br>
 Saisissez le code du pasteBin.<br>
 Par exemple, pour un pasteBin à l'adresse http://pastebin.com/abcxyz456, vous devez saisir : _**abcxyz456**_<br>
-Puis, donner une description à votre lien.<br>
-Cela permet de facilement l'identifier lorsque vous aurez rentré plusieurs liens.
-
+Vous pouvez renseigner plusieurs liens pastebin dans un même dossier.
 
 Avec un compte pasteBin, vous pouvez mettre à jour un pasteBin existant.<br>
 Cela évite de supprimer/ajouter le nouvel identifiant dans vStream.<br>
@@ -379,5 +383,5 @@ L'outil Up2Paste (**U2P**), permet de créer automatiquement un fichier au bon f
 - fichier CSV
 
 
-L'outil et son utilisation est disponible ici : https://github.com/Up2Paste/Windows
+L'outil et son utilisation sont disponibles ici : https://github.com/Up2Paste/Windows
 
