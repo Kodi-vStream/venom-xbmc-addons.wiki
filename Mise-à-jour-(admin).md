@@ -23,7 +23,7 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
 
 https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/releases/latest
 
-- Puis comparer la version installée à celle proposer pour l'addon. On se limite aux Sources et Hosters.
+- Puis comparer la version installée à celle proposer pour l'addon. (Il n'y a plus de limite aux Sources et Hosters).
 
 https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/OLD...NEWS
 
