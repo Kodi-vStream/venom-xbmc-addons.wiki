@@ -87,10 +87,10 @@ Cela ajoutera ces deux actions :
 ![image](https://user-images.githubusercontent.com/47307622/74785244-2496c500-52aa-11ea-96b2-af36f1bc8b29.png)
 
 Ajouter les fenêtres intéressantes, par le menu **Window, Show view, Other ...**
-_General / Console_
-_Debug / Variables_
-_Debug / Debug_
-_Debug / Breakpoints_
+_General / Console_<br>
+_Debug / Variables_<br>
+_Debug / Debug_<br>
+_Debug / Breakpoints_<br>
 
 
 **7 - Projet VStream dans Eclipse**
