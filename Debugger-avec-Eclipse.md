@@ -111,17 +111,43 @@ Modifier le fichier default.py pour déclarer le chemin des sources PyDev :
 
 **8 - Debugger Vstream**
 
-Modifier le fichier default.py mettre 
-`DEBUG = True`
--> enregistrer le fichier
+Ce morceau de code vous permet de mettre en pause le fichier que vous voulez debugguer : 
 
-Appuyer sur le petit cafard vert (CELUI AVEC LE 'p'), le _Debug Server_ doit démarrer.
+```
+# Mettre True pour activer le debug
+DEBUG = False
+
+if DEBUG:
+
+    import sys  # pydevd module need to be copied in Kodi\system\python\Lib\pysrc
+    sys.path.append('H:\Program Files\Kodi\system\Python\Lib\pysrc')
+
+    try:
+        import pysrc.pydevd as pydevd
+        pydevd.settrace('localhost', stdoutToServer=True, stderrToServer=True)
+    except ImportError:
+        try:
+            import pydevd  # with the addon script.module.pydevd, only use `import pydevd`
+            pydevd.settrace('localhost', stdoutToServer=True, stderrToServer=True)
+        except ImportError:
+            sys.stderr.write("Error: " + "You must add org.python.pydev.debug.pysrc to your PYTHONPATH.")
+```
+
+
+Copier ce code en haut de votre fichier et modifier la valeur :<br>
+`DEBUG = True`
+
+Ce code existe déjà dans le fichier default.py.
+Si vous activer le DEBUG dans le fichier default.py, cela vous permettra de debugger n'importe quelle source.
+
+
+Appuyer ensuite sur le petit cafard vert (CELUI AVEC LE 'p'), le _Debug Server_ doit démarrer.
 
 ![image](https://user-images.githubusercontent.com/47307622/82497102-07160900-9aee-11ea-9bfe-5f1edd0aace3.png)
 
 Lancer KODI.
 
-En arrivant dans Vstream, un premier arrêt va arriver : 
+En arrivant dans votre source en naviguant dans Vstream, un premier arrêt va arriver : 
 
 ![image](https://user-images.githubusercontent.com/47307622/74788448-0a60e500-52b2-11ea-88e7-bda7bcab965f.png)
 
