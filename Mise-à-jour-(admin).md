@@ -35,11 +35,16 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/0.6.5...0.6.
 
 ## Mise à jour total
 
+### 1. Vérification des sources
+
 - Vérifier **plugin.video.vstream/resources/settings.xml**
 
 `<setting visible="false" id="plugin_adkami_com" type="bool" label="ADKami" default="true"/>`
 
 Tous les sites doivent être présents ou supprimés s'ils n'existent plus. L'id du site correspond toujours à **plugin_NOMDUFICHIER**
+
+
+### 2. Changer la version
 
 - Modifier **plugin.video.vstream/addon.xml**
 
@@ -53,6 +58,8 @@ Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple
 
 - Vérifier que **addons.xml.md5** a été modifié.
 
+### 3. Préparer l'archive
+
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version**
 Le zip contient le dossier plugin.video.vstream (ce n'est pas directement le contenu du dossier)
 Le zip ne doit pas contenir de fichiers.pyo, il peut contenior des fichiers *.pyc dans le dossier lib
@@ -62,7 +69,7 @@ Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
 
 Faire votre commit sur la branche bêta.
 
-### Sur Github.
+### 4. pull request Github
 
 - Faire, merger et confirmer la pull request : compare master à bêta.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
@@ -71,18 +78,17 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
+### 5. Création de la release
 
-### 2. Créer une release (Draft news release) 
-
+(Draft news release)<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
 
 - Tag Version `exemple: 0.8.5`
-- Target Beta.
+- Target : `Beta`.
 - Release Title `exemple: Version 0.8.5`
+- Description : `exemple: Version 0.8.5`
+- **Attacher le zip** (celui qui a été mis dans repo/plugin.video.vstream)
 
-**Important**: Le (Tag version) doit toujours suivre la logique des numéros.
-- Exemple pour une version mensuel 0.6.3, 0.6.4, ...etc. On peut faire 9 mises à jour.
-
-Attacher le zip que vous avez mis dans repo/plugin.video.vstream
+=> Publier la release
 
 La mise à jour auto fonctionnera grâce à addons.xml et les autres pourront avoir un zip propre grâce à la release.
