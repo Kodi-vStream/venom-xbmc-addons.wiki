@@ -39,7 +39,7 @@ https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/0.6.5...0.6.
 
 `<setting visible="false" id="plugin_adkami_com" type="bool" label="ADKami" default="true"/>`
 
-Tous les sites doivent être présent ou supprimer s'il n'existe plus. L'id du site correspond toujours à **plugin_NOMDUFICHIER**
+Tous les sites doivent être présents ou supprimés s'ils n'existent plus. L'id du site correspond toujours à **plugin_NOMDUFICHIER**
 
 - Modifier **plugin.video.vstream/addon.xml**
 
@@ -47,13 +47,16 @@ Tous les sites doivent être présent ou supprimer s'il n'existe plus. L'id du s
 
 Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple.
 
-Lancer **addons_xml_generator.py** dans un IDE et run le script (supporte python 2&3).
+- Lancer **addons_xml_generator.py** dans un IDE et run le script (supporte python 2&3).
 
 - Vérifier que **addons.xml** (ATTENTION "addons" qui se trouve à la racine du github, pas plugin.video.vstream/addon.xml ) a été modifié avec la bonne version.
 
-- Vérifier que **addons.xml.md5** ait était modifié.
+- Vérifier que **addons.xml.md5** a été modifié.
 
-- Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version** (pas de .pyo) (pas de fichiers hosters/trash et sites/trash)
+- Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version**
+Le zip contient le dossier plugin.video.vstream (ce n'est pas directement le contenu du dossier)
+Le zip ne doit pas contenir de fichiers.pyo, il peut contenior des fichiers *.pyc dans le dossier lib
+Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
 
 - Déplacer le dossier zip dans le dossier repo/plugin.video.vstream
 
@@ -61,8 +64,12 @@ Faire votre commit sur la branche bêta.
 
 ### Sur Github.
 
-- Faire un pull request compare master à bêta et commit.
-- Faire un pull request compare bêta à master et commit.
+- Faire et valider la pull request : compare master à bêta et commit.
+https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
+
+- Faire et valider la pull request : compare bêta à master et commit.
+https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
+
 
 Faite une nouvelle release et attacher le zip que vous avez mis dans repo/plugin.video.vstream
 
