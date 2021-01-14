@@ -23,7 +23,7 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
 
 https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/releases/latest
 
-- Puis comparer la version installée à celle proposer pour l'addon. (Il n'y a plus de limite aux Sources et Hosters).
+- Puis comparer la version installée à celle proposer pour l'addon. (Ce n'est pas limité aux Sources et Hosters).
 
 https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/OLD...NEWS
 
@@ -64,13 +64,25 @@ Faire votre commit sur la branche bêta.
 
 ### Sur Github.
 
-- Faire et valider la pull request : compare master à bêta et commit.
+- Faire, merger et confirmer la pull request : compare master à bêta.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 
-- Faire et valider la pull request : compare bêta à master et commit.
+- Faire, merger et confirmer la pull request : compare bêta à master et commit.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
-Faite une nouvelle release et attacher le zip que vous avez mis dans repo/plugin.video.vstream
+
+### 2. Créer une release (Draft news release) 
+
+https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
+
+- Tag Version `exemple: 0.8.5`
+- Target Beta.
+- Release Title `exemple: Version 0.8.5`
+
+**Important**: Le (Tag version) doit toujours suivre la logique des numéros.
+- Exemple pour une version mensuel 0.6.3, 0.6.4, ...etc. On peut faire 9 mises à jour.
+
+Attacher le zip que vous avez mis dans repo/plugin.video.vstream
 
 La mise à jour auto fonctionnera grâce à addons.xml et les autres pourront avoir un zip propre grâce à la release.
