@@ -48,7 +48,7 @@ Tous les sites doivent être présents ou supprimés s'ils n'existent plus. L'id
 
 - Modifier **plugin.video.vstream/addon.xml**
 
-`<addon id="plugin.video.vstream" name="vStream" version="0.6.9" provider-name="Venom, TmpName, Arias800">`
+`<addon id="plugin.video.vstream" name="vStream" version="0.6.9" provider-name="venom-xbmc-addons">`
 
 Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple.
 
