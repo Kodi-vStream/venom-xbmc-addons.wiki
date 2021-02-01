@@ -71,10 +71,11 @@ Faire votre commit sur la branche bêta.
 
 ### 4. pull request Github
 
-- Utiliser ce lien pour **merger** puis **confirmer** la pull request : compare master à bêta.<br>
+- Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare master à bêta.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 
-- Utiliser ce lien pour **merger** puis **confirmer** la pull request : compare bêta à master et commit.<br>
+
+- Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare bêta à master et commit.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
