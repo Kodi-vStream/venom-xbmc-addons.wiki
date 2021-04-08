@@ -62,7 +62,7 @@ Il suffit de modifier la version toujours en trois chiffre **0.7.0** par exemple
 
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version**.<br>
 Le zip contient le dossier plugin.video.vstream (ce n'est pas directement le contenu du dossier).<br>
-Le zip ne doit pas contenir de fichiers.pyo, il peut contenir des fichiers *.pyc dans le dossier lib.
+Le zip ne doit pas contenir de fichiers.pyo, il peut contenir des fichiers *.pyc dans le dossier lib.<br>
 Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
 
 - Déplacer le dossier zip dans le dossier repo/plugin.video.vstream
