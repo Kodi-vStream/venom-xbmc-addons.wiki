@@ -41,7 +41,7 @@ Faire le commit sur la branche bêta.
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 
 
-- Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare bêta à master et commit.<br>
+- Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare bêta à master.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
