@@ -50,10 +50,10 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 (Draft news release)<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
 
-- Tag Version `exemple: 0.8.5`
+- Tag Version `exemple: 1.5.0`
 - Target : `Beta`.
-- Release Title `exemple: Version 0.8.5`
-- Description : `exemple: Version 0.8.5`
+- Release Title `exemple: Version 1.5.0`
+- Description : `exemple: Version 1.5.0`
 - **Attacher le zip** (celui qui a été mis dans repo/plugin.video.vstream)
 
 => Publier la release
