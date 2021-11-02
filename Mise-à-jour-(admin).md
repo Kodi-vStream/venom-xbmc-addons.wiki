@@ -1,5 +1,5 @@
 
-## Mise à jour total
+## Mise à jour totale
 
 ### 1. Vérification des sources
 
@@ -16,7 +16,7 @@ Tous les sites doivent être présents ou supprimés s'ils n'existent plus. L'id
 
 `<addon id="plugin.video.vstream" name="vStream" version="1.2.0" provider-name="venom-xbmc-addons">`
 
-Il suffit de modifier la version toujours en trois chiffre **1.5.0** par exemple.
+Il suffit de modifier la version toujours en trois chiffres **1.5.0** par exemple.
 
 - Lancer **addons_xml_generator.py** dans un IDE et run le script (supporte python 2&3).
 
@@ -59,44 +59,4 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
 => Publier la release
 
 La mise à jour auto fonctionnera grâce à addons.xml et les autres pourront avoir un zip propre grâce à la release.
-
-
-
-***
-***
-
-## Mise à jour entre les versions (**OBSOLETE**)
-
-### 1. Faire un Pull Request sur master (pour sécuriser le code)
-
-https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
-
-### 2. Créer une release (Draft news release) 
-
-https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
-
-- Tag Version `exemple: 0.6.31`
-- Target Beta.
-- Release Title `exemple: Version 0.6.31`
-- Describle this release: 
-`## ATTENTION: Ceci est une mise à jour automatique il n'y a pas de Zip.`
-
-**Important**: Le (Tag version) doit toujours suivre la logique des numéros.
-- Exemple pour une version mensuel 0.6.3, 0.6.4, ...etc. On peut faire 9 mises à jour.
-- Exemple pour une version rapide 0.6.31, 0.6.32, ...etc. On peut faire 9 mises à jour.
-
-### 3. Comment ça fonctionne: 
-- L'addon va vérifier **tous les 3 jours** la dernière release.
-
-https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/releases/latest
-
-- Puis comparer la version installée à celle proposer pour l'addon. (Ce n'est pas limité aux Sources et Hosters).
-
-https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/OLD...NEWS
-
-**exemple:**
-
-https://api.github.com/repos/Kodi-vStream/venom-xbmc-addons/compare/0.6.5...0.6.52
-
-
 
