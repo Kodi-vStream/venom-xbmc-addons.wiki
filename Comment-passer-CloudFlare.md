@@ -33,7 +33,6 @@ Enregistrer le fichier et nommer-le : "install.bat"
 _4. Installation de FlareSolverr_
 <br>
 Exécuter le fichier "install.bat" en double-cliquant dessus.<br>
-**-> Cela ne doit être fait qu'une seule fois.**
 
 <br>
 
