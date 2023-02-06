@@ -3,24 +3,55 @@ Vous pouvez passer les sources protégées par cloudFlare en utilisant l'outil F
 # Windows
 
 ### INSTALLATION
-1. Télécharger et installer la dernière version de Python à cette adresse :
+_1. PYTHON<br>_
+Télécharger et installer la dernière version de Python à cette adresse :
 https://www.python.org/downloads/
 
-2. Rendez-vous ensuite à cette adresse :
+<br>
+
+_2. FlareSolverr_
+<br>
+Rendez-vous ensuite à cette adresse :
 https://github.com/FlareSolverr/FlareSolverr/releases<br>
 Et téléchargez le fichier "Source code (zip)" de la dernière version.
+Décompressez le fichier zip.
 
-3. Décompressez le fichier zip.<br>
-Placer dans ce nouveau dossier de FlareSolverr, les deux fichiers ci-joint.
+<br>
 
-4. Exécuter le fichier "install.bat" en double-cliquant dessus.<br>
+_3. Préparation de l'Installation de FlareSolverr_
+<br>
+Dans le dossier de FlareSolverr<br>
+Créer un nouveau fichier texte et placez-y ces deux lignes : <br>
+```
+%USERPROFILE%\AppData\Local\Programs\Python\Python311\Scripts\pip install -r requirements.txt
+pause
+```
+Enregistrer le fichier et nommer-le : "install.bat"
+
+<br>
+
+_4. Installation de FlareSolverr_
+<br>
+Exécuter le fichier "install.bat" en double-cliquant dessus.<br>
 **-> Cela ne doit être fait qu'une seule fois.**
+
+<br>
+
+_5. Préparation de FlareSolverr_
+<br>
+Dans le dossier de FlareSolverr<br>
+Créer un nouveau fichier texte et placez-y cette ligne : <br>
+```
+%USERPROFILE%\AppData\Local\Programs\Python\Python311\python src/flaresolverr.py
+```
+
+Enregistrer le fichier et nommer-le : "flare.bat"<br>
+
 
 ### DEMARRER FLARESOLVERR
 
-A chaque fois que vous vouder activer FlareSolverr, il vous suffit d'exécuter le fichier : 
+A chaque fois que vous voudrez activer FlareSolverr, il vous suffit d'exécuter le fichier : 
 `Flare.bat`
-
 
 
 Vous obtiendrez cette fenêtre : 
@@ -30,10 +61,11 @@ Vous obtiendrez cette fenêtre :
 Si vous utilisez Kodi sur le même PC, vous n'avez rien d'autre à faire.<br>
 Sinon, indiquer l'adresse ip de ce PC dans l'adresse flaresolverr du paramètre de vStream.
 
+<br>
 
 # ANDROID
 
-### INSTALLATION
+### Installation
 Si vous utilisez Kodi sur un appareil Android, suivez la procédure ci-dessus pour exécuter flaresolverr sur un PC windows qui se trouve sur le même réseau que votre boitier Android.
 
 ### Paramètrage
