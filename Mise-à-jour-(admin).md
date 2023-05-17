@@ -1,16 +1,8 @@
 
 ## Mise à jour totale
 
-### 1. Vérification des sources
 
-- Vérifier **plugin.video.vstream/resources/settings.xml**
-
-`<setting visible="false" id="plugin_adkami_com" type="bool" label="ADKami" default="true"/>`
-
-Tous les sites doivent être présents ou supprimés s'ils n'existent plus. L'id du site correspond toujours à **plugin_NOMDUFICHIER**
-
-
-### 2. Changer la version
+### 1. Changer la version
 
 - Modifier **plugin.video.vstream/addon.xml**
 
@@ -24,7 +16,7 @@ Il suffit de modifier la version toujours en trois chiffres **1.5.0** par exempl
 
 - Vérifier que **addons.xml.md5** a été modifié.
 
-### 3. Préparer l'archive
+### 2. Préparer l'archive
 
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version**.<br>
 Le zip contient le dossier plugin.video.vstream (ce n'est pas directement le contenu du dossier).<br>
@@ -35,7 +27,7 @@ Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
 
 Faire le commit sur la branche bêta.
 
-### 4. pull request Github
+### 3. pull request Github
 
 - Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare master à bêta.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
@@ -45,7 +37,7 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
-### 5. Création de la release
+### 4. Création de la release
 
 (Draft news release)<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
