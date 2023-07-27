@@ -29,6 +29,10 @@ Cocher 'PyDev' puis **Next** jusqu'à **Finish**
 ![image](https://user-images.githubusercontent.com/47307622/74783522-2a8aa700-52a6-11ea-9a7c-70d429ae24b2.png)
 
 
+Il est possible qu'on vous demande de valider le Trust Authorities de GitHub.com
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/4def8550-aa12-43c0-84b3-e854d9178e2e)
+
+
 **4 - Récupérer les sources PySrc**
 A REFAIRE APRES LES MISES A JOUR DE KODI (De 17.6 à 18.4 ou de 18.5 à 18.6 par exemple)
 
