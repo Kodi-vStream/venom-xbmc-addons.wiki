@@ -30,7 +30,8 @@ Cocher 'PyDev' puis **Next** jusqu'à **Finish**
 
 
 Il est possible qu'on vous demande de valider le Trust Authorities de GitHub.com
-![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/4def8550-aa12-43c0-84b3-e854d9178e2e)
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/fbf9ac7d-e2c7-4710-9225-d7d2aed7769a)
+
 
 
 **4 - Récupérer les sources PySrc**
