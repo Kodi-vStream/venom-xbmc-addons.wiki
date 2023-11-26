@@ -21,13 +21,12 @@ Il suffit de modifier la version toujours en trois chiffres **1.5.0** par exempl
 - Crée un zip du dossier plugin.video.vstream nommé plugin.video.vstream-**version**.<br>
 Le zip contient le dossier plugin.video.vstream (ce n'est pas directement le contenu du dossier).<br>
 Le zip ne doit pas contenir de fichiers.pyo, il peut contenir des fichiers *.pyc dans le dossier lib.<br>
-Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
-
+- Ouvrir le zip pour supprimer les dossiers : hosters/trash et sites/trash
 - Déplacer le dossier zip dans le dossier repo/plugin.video.vstream
 
-Faire le commit sur la branche bêta.
+### 3. Faire le commit sur la branche bêta.
 
-### 3. pull request Github
+### 4. pull request Github
 
 - Utiliser ce lien pour **create**, **merge** et **confirm** la pull request : compare master à bêta.<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
@@ -37,7 +36,7 @@ https://github.com/Kodi-vStream/venom-xbmc-addons/compare/master...Beta
 https://github.com/Kodi-vStream/venom-xbmc-addons/compare/Beta...master
 
 
-### 4. Création de la release
+### 5. Création de la release
 
 (Draft news release)<br>
 https://github.com/Kodi-vStream/venom-xbmc-addons/releases/new
