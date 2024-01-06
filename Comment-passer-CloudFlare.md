@@ -48,6 +48,13 @@ Dans le dossier où vous avez décompressé le zip, repérer et exécuter le fic
 ![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/f52393b8-5f10-4c10-bdd0-7ebcddbd66a9)
 
 <br>
+Il est possible que la pare-feu Windows vous demande d'autoriser FlareSolverr sur votre réseau, vous devez "Autoriser l'accès" aux réseaux privés :
+
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/f88ccdee-75d6-4566-9992-e2c35b314520)
+
+
+
+<br>
 Vous obtenez alors cette fenêtre : 
 
 ![image](https://user-images.githubusercontent.com/47307622/153732451-823209bc-f50d-4bcb-9dd0-916e2fde1b6a.png)
