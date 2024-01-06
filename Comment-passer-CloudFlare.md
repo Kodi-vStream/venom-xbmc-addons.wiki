@@ -9,8 +9,11 @@ Dans ce cas, ce PC sera utilisé pour contourner la protection Cloudflare alors 
 
 ## _1. Installer FlareSolverr_
 <br>
-Rendez-vous à cette adresse :
-https://github.com/FlareSolverr/FlareSolverr/releases<br>
+
+Rendez-vous à cette adresse : <br> 
+https://github.com/FlareSolverr/FlareSolverr/releases
+
+<br>
 Et téléchargez le fichier "Source code (zip)" de la dernière version.<br>
 Décompressez le fichier zip dans l'emplacement de voter choix.
 <br>
