@@ -14,7 +14,7 @@ Rendez-vous à cette adresse : <br>
 https://github.com/FlareSolverr/FlareSolverr/releases
 
 <br>
-Et téléchargez le fichier "Source code (zip)" de la dernière version.<br>
+Et téléchargez le fichier "flaresolverr_windows_x64.zip" de la dernière version.<br>
 Décompressez le fichier zip dans l'emplacement de voter choix.
 <br>
 <br>
