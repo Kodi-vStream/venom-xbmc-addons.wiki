@@ -57,7 +57,8 @@ Il est possible que la pare-feu Windows vous demande d'autoriser FlareSolverr su
 <br>
 Vous obtenez alors cette fenêtre : 
 
-![image](https://user-images.githubusercontent.com/47307622/153732451-823209bc-f50d-4bcb-9dd0-916e2fde1b6a.png)
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/12955d91-69b9-438a-bb48-892e3b7ceedd)
+
 
 **Vous devrez toujours lancer ce programme avant d'utiliser vStream.**<br>
 
