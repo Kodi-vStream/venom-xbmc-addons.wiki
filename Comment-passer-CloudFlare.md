@@ -1,66 +1,59 @@
 Vous pouvez passer les sources protégées par cloudFlare en utilisant l'outil FlareSolverr.
 
-# Windows
+# INTRODUCTION
 
-### INSTALLATION
-_1. PYTHON<br>_
-Télécharger et installer la dernière version de Python à cette adresse :
-https://www.python.org/downloads/
+FlareSolverr ne peut pas être utilisé directement sur un équipement Android (une box, une Shield, un FireStick, ...).
+Mais pas de panique, il y a une solution si vous avez en plus un ordinateur (PC Windows, Linux, MAC...)
+Dans ce cas, ce PC sera utilisé pour contourner la protection Cloudflare alors même que vous profiterez des vidéos sur votre équipement Android.
 
+
+# _1. Installer FlareSolverr_
 <br>
-
-_2. FlareSolverr_
-<br>
-Rendez-vous ensuite à cette adresse :
+Rendez-vous à cette adresse :
 https://github.com/FlareSolverr/FlareSolverr/releases<br>
-Et téléchargez le fichier "Source code (zip)" de la dernière version.
-Décompressez le fichier zip.
-
-<br>
-
-_3. Préparation de l'Installation de FlareSolverr_
-<br>
-Dans le dossier de FlareSolverr<br>
-Créer un nouveau fichier texte et placez-y ces deux lignes : <br>
-```
-%USERPROFILE%\AppData\Local\Programs\Python\Python311\Scripts\pip install -r requirements.txt
-pause
-```
-Enregistrer le fichier et nommer-le : "install.bat"
-
-<br>
-
-_4. Installation de FlareSolverr_
-<br>
-Exécuter le fichier "install.bat" en double-cliquant dessus.<br>
-
-<br>
-
-_5. Préparation de FlareSolverr_
-<br>
-Dans le dossier de FlareSolverr<br>
-Créer un nouveau fichier texte et placez-y cette ligne : <br>
-```
-%USERPROFILE%\AppData\Local\Programs\Python\Python311\python src/flaresolverr.py
-```
-
-Enregistrer le fichier et nommer-le : "flare.bat"<br>
+Et téléchargez le fichier "Source code (zip)" de la dernière version.<br>
+Décompressez le fichier zip dans l'emplacement de voter choix.
 
 
-### DEMARRER FLARESOLVERR
 
-A chaque fois que vous voudrez activer FlareSolverr, il vous suffit d'exécuter le fichier : 
-`Flare.bat`
+## _2. Utiliser FlareSolverr_
+
+### Si vous n'utilisez pas un système Windows
+vous devez suivre les tutos ici : <br>
+https://github.com/FlareSolverr/FlareSolverr
 
 
+### Si vous utilisez Windows
+dans le nouveau dossier, repérer et exécuter le fichier *flaresolverr.exe*<br>
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/f52393b8-5f10-4c10-bdd0-7ebcddbd66a9)
+
+<br><br>
 Vous obtiendrez cette fenêtre : 
 
 ![image](https://user-images.githubusercontent.com/47307622/153732451-823209bc-f50d-4bcb-9dd0-916e2fde1b6a.png)
 
-Si vous utilisez Kodi sur le même PC, vous n'avez rien d'autre à faire.<br>
-Sinon, indiquer l'adresse ip de ce PC dans l'adresse flaresolverr du paramètre de vStream.
+Vous devrez toujours lancer ce programme avant d'utiliser vStream.<br>
 
+*REMARQUE*
+Une fois que votre vidéo (film ou série) est démarrée dans Kodi, vous pouvez arrêter FlareSolverr avec la croix de fermeture de la fenêtre (en haut à droite).<br>
+<br><br>
+
+## _3. Paramétrer vStream_
+Si vous utilisez Kodi sur le même PC, vous n'avez rien d'autre à faire.<br>
+vStream est déjà configuré avec de bonnes valeurs par défaut.<br>
 <br>
+
+Si vous utilisez vStream sur un autre équipement, rendez-vous dans les paramètres de vStream : 
+- Activer l'option "Utiliser FlareSolverr"
+- Renseigner l'adresse *IPV4* local de votre PC
+
+![image](https://github.com/Kodi-vStream/venom-xbmc-addons/assets/47307622/5ab3bf83-d84f-4cdf-a6c7-a54501ad8079)
+
+<br>Voici comment obtenir l'adresse *IPV4* locale de votre PC : <br>
+https://lecrabeinfo.net/connaitre-son-adresse-ip-locale-sur-un-pc-windows.html
+<br><br>
+Je vous recommande la méthode 3, l'adresse est visible rapidement sur la section "Wifi" ou "Ethernet".
+
 
 # ANDROID
 
