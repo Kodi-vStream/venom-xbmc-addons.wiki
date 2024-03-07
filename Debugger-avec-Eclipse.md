@@ -41,6 +41,10 @@ A REFAIRE APRES LES MISES A JOUR DE KODI (De 17.6 à 18.4 ou de 18.5 à 18.6 par
 
 Copier le dossier PySrc, depuis Pydev dans l'installation d'eclipse, vers le dossier \python\lib\ de KODI.
 
+Selon la version d'Eclipse, peut se trouver là :<br>
+C:\Users\UserName\.p2\pool\plugins\org.python.pydev.core_XX.Y.Z.nnnnnnnnn\pysrc
+
+
 ![image](https://user-images.githubusercontent.com/47307622/74786603-6aa15800-52ad-11ea-9126-2f2d6705db28.png)
 
 **INIT**
