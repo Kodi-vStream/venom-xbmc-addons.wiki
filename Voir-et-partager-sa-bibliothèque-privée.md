@@ -22,13 +22,6 @@ Le fichier PasteBin doit contenir une ligne d’entête avec la liste des champs
 Et vous remplissez ensuite le fichier selon ces champs.
 
 
-Si vos fichiers sont stockés sur **UptoBox**, utilisez directement cet outil pour générer le PasteBin :
-
-=> Pour l'outil Up2Paste (**U2P**), [VOIR ICI](https://github.com/Kodi-vStream/venom-xbmc-addons/wiki/Voir-et-partager-sa-biblioth%C3%A8que-priv%C3%A9e/#outil)
-
-Cet outil permet également d'importer depuis un simple fichier `csv` constitué des titres de films et des liens.
-
-
 
 Dans vStream, rendez vous ensuite sur la source **PasteBin**.<br>
 Un menu propose : 
@@ -53,11 +46,9 @@ N'oubliez pas d'activer les métadonnées dans les paramètres de l'extension vS
 
 
 
-## PRÉPARATION MANUELLE
+## PRÉPARATION
 
-Si vous n'utiliser pas l'outil pour préparer le fichier PasteBin,<br>
-ou si vous voulez modifier quelques informations manuellement,<br>
-voici comment le fichier doit être constitué.
+Voici comment le fichier doit être constitué.
 
 
 ### Déclarer des films
@@ -407,22 +398,6 @@ serie;66788;13 Reasons Why;4;['Séries préférées', 'D:Netflix'];{1: "h0jydwlc
 Dans cet exemple, pour accéder à la série "13 Reasons Why", il faudra passer par le dossier "Diffuseur", puis par le dossier "NETFLIX".
 Ou directement dans le dossier "Séries préférées".
 
-
-_L'outil UpToPaste (**U2P) produit automatiquement ces deux regroupements grâce aux informations TMDB :<br>_
-- Réalisateurs
-- Diffuseurs (NETFLIX, Canal+, OCS, AppleTV+, Disney+, ...)
-
 =><u>Les alias de groupe "R" et "D" sont réservés dans ce sens : </u>
 GROUPES={"R":"Réalisateurs","D":"Diffuseurs"}
-
-
-## OUTIL
-
-L'outil Up2Paste (**U2P**), permet de créer automatiquement un fichier au bon format, à partir des sources :
-- Compte UPTOBOX privé
-- Dossier UPTOBOX publique
-- fichier CSV
-
-
-L'outil et son utilisation sont disponibles ici : https://github.com/Up2Paste/Windows
 
