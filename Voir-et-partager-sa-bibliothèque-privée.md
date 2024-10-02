@@ -1,6 +1,6 @@
 
 Vous voulez voir sur vStream la bibliothèque que vous entretenez sur :
-- un hebergeur (UptoBox, 1fichier, Uploaded, etc.)
+- un hebergeur (1fichier, Uploaded, alldebrid, etc.)
 - un débrideur (AllDebrid, debrid-file.com, etc.)
 - en FTP, sur un site http
 - etc.
@@ -92,7 +92,7 @@ Pour l'outil Up2Paste (**U2P**), [VOIR ICI](https://github.com/Kodi-vStream/veno
 ### CHAMPS
 
 Voici la liste des champs disponibles : 
--    CAT      # (optionnel) - Catégorie 'film', 'serie' ou 'anime' (Film par défaut)
+-    CAT      # (optionnel) - Catégorie 'film', 'serie', 'anime' ou 'divers' ('film' est par défaut si non précisé)
 -    TMDB     # (optionnel) - Identifiant du média sur le site TheMovieDB
 -    TITLE    # Titre de la vidéo
 -    SAISON   # Saison pour les séries OU Saga pour les films (ex 'Mission impossible') (optionnel pour les films)
