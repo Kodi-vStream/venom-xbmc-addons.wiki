@@ -4,6 +4,8 @@
 
 ### 1. Changer la version
 
+- Mettre à jour le fichier changelog.txt
+
 - Modifier **plugin.video.vstream/addon.xml**
 
 `<addon id="plugin.video.vstream" name="vStream" version="1.2.0" provider-name="venom-xbmc-addons">`
