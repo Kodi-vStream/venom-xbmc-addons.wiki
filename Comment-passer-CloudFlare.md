@@ -12,6 +12,10 @@ Dans ce cas, ce PC sera utilisé pour contourner la protection Cloudflare alors 
 
 Rendez-vous à cette adresse : <br> 
 https://github.com/FlareSolverr/FlareSolverr/releases
+<br>
+Ou sur cette variante qui est souvent plus à jour : <br> 
+https://github.com/smeinecke/FlareSolverr/releases
+
 
 <br>
 Et téléchargez le fichier "flaresolverr_windows_x64.zip" de la dernière version.<br>
